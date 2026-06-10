@@ -1,0 +1,134 @@
+/**
+ * Footer publik terpadu — dipakai di semua halaman (beranda, direktori, tentang, detail).
+ * Container selaras header: 1240px + gutter 6.25rem (desain Figma 1440px).
+ */
+:root {
+  --dp-site-max: 1240px;
+  --dp-site-gutter: clamp(1rem, 4vw, 6.25rem);
+  /* Geser kolom alamat & jam operasional ke kanan — ubah nilai ini untuk penyesuaian */
+  --dp-footer-mid-offset: 3.5rem;
+  /* Geser menu navigasi (Beranda, Direktori, Tentang) ke kiri — ubah nilai ini */
+  --dp-header-nav-offset: 2.25rem;
+}
+
+.dp-public-footer {
+  position: relative !important;
+  top: auto !important;
+  left: auto !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  margin: clamp(2rem, 5vw, 3rem) auto 0;
+  padding: clamp(1.5rem, 4vw, 2.5rem) var(--dp-site-gutter);
+  box-sizing: border-box;
+  background: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.dp-public-footer__grid,
+.dp-public-footer .dp-site-shell.dp-public-footer__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1.25rem, 3vw, 3rem);
+  width: 100%;
+  max-width: var(--dp-site-max);
+  margin-inline: auto;
+  align-items: start;
+  box-sizing: border-box;
+}
+
+.dp-public-footer__contact,
+.dp-public-footer__address,
+.dp-public-footer__hours {
+  min-width: 0;
+}
+
+.dp-public-footer__address,
+.dp-public-footer__hours {
+  padding-left: var(--dp-footer-mid-offset);
+  box-sizing: border-box;
+}
+
+.dp-public-footer__logos {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1rem;
+  margin-bottom: 1rem;
+}
+
+.dp-public-footer__logo {
+  width: auto;
+  max-height: 3.25rem;
+  object-fit: contain;
+}
+
+.dp-public-footer__heading {
+  margin: 0 0 0.75rem;
+  color: #002b6a;
+  font-family: "Roboto-ExtraBold", "Roboto-Bold", Helvetica, Arial, sans-serif;
+  font-weight: 800;
+  font-size: clamp(1rem, 1.6vw, 1.25rem);
+  line-height: 1.35;
+}
+
+.dp-public-footer__email {
+  margin: 0 0 0.75rem;
+  color: #002b6a;
+  font-family: "Roboto-Bold", Helvetica, Arial, sans-serif;
+  font-weight: 700;
+  font-size: clamp(0.95rem, 1.5vw, 1.125rem);
+}
+
+.dp-public-footer__text {
+  margin: 0;
+  color: #002b6a;
+  font-family: "Roboto-Medium", Helvetica, Arial, sans-serif;
+  font-size: clamp(0.9rem, 1.4vw, 1rem);
+  line-height: 1.5;
+  font-style: normal;
+}
+
+.dp-public-footer__copyright {
+  position: relative !important;
+  top: auto !important;
+  left: auto !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  padding: 0.85rem 1rem;
+  box-sizing: border-box;
+  background: #002b6a;
+  text-align: center;
+}
+
+.dp-public-footer__copyright p {
+  margin: 0;
+  color: #ffffff;
+  font-family: "Roboto-Medium", Helvetica, Arial, sans-serif;
+  font-size: clamp(0.85rem, 1.4vw, 1rem);
+}
+
+@media (max-width: 992px) {
+  .dp-public-footer__grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .dp-public-footer__hours {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 640px) {
+  .dp-public-footer__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dp-public-footer__hours {
+    grid-column: auto;
+  }
+}

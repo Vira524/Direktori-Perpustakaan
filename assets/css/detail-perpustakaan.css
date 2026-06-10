@@ -1,0 +1,713 @@
+/**
+ * Detail perpustakaan: dua kolom (info | peta) di desktop, stack di mobile;
+ * nilai teks mengikuti panjang konten (min-height baris, height auto).
+ */
+.dp-detail.PERPUSTAKAAN-UM {
+  min-width: 0 !important;
+  min-height: 0 !important;
+  width: 100% !important;
+  overflow-x: clip;
+  overflow-y: visible;
+}
+
+/* styleperpusum.css memakai tinggi Figma (~2661px); di halaman detail ikuti konten */
+.dp-detail.PERPUSTAKAAN-UM .rectangle {
+  width: 100% !important;
+  max-width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  top: 0 !important;
+  bottom: 0 !important;
+}
+
+.dp-detail .rectangle {
+  width: 100% !important;
+  max-width: 100% !important;
+}
+
+/* Footer selaras dengan lebar main detail (1400px) */
+.dp-detail .dp-public-footer {
+  padding-inline: clamp(1rem, 4vw, 2.5rem) !important;
+}
+
+.dp-detail .dp-public-footer__grid {
+  max-width: min(100%, 1400px) !important;
+  margin-inline: auto !important;
+}
+
+.dp-detail .kategori {
+  position: relative !important;
+  left: auto !important;
+  top: auto !important;
+  width: 100% !important;
+  max-width: min(100%, 1400px) !important;
+  height: auto !important;
+  min-height: 0 !important;
+  margin: 0 auto !important;
+  /* Template asli: main di top:99px di bawah header fixed 99px */
+  padding-top: calc(99px + clamp(1rem, 3vw, 2rem)) !important;
+  padding-right: clamp(1rem, 4vw, 2.5rem) !important;
+  padding-bottom: clamp(1rem, 3vw, 2rem) !important;
+  padding-left: clamp(1rem, 4vw, 2.5rem) !important;
+  box-sizing: border-box;
+}
+
+/* Header fixed: lebar penuh, jarak fleksibel (bukan gap 487px + width 1440px) */
+.dp-detail.PERPUSTAKAAN-UM .header {
+  width: 100% !important;
+  max-width: 100% !important;
+  left: 0 !important;
+  right: 0 !important;
+  gap: clamp(0.75rem, 3vw, 2rem) !important;
+  justify-content: space-between !important;
+  padding-left: clamp(1rem, 4vw, 2.5rem) !important;
+  padding-right: clamp(1rem, 4vw, 2.5rem) !important;
+  box-sizing: border-box;
+}
+
+.dp-detail.PERPUSTAKAAN-UM .logo-2,
+.dp-detail .dp-public-header__logos {
+  flex: 0 1 auto !important;
+  min-width: 0 !important;
+  max-width: fit-content !important;
+  justify-content: flex-start !important;
+  margin-right: auto !important;
+}
+
+.dp-detail.PERPUSTAKAAN-UM .dp-public-header__nav {
+  flex: 0 1 auto !important;
+  min-width: 0 !important;
+  flex-wrap: nowrap !important;
+  gap: clamp(0.75rem, 2.5vw, 1.75rem) !important;
+}
+
+.dp-detail.PERPUSTAKAAN-UM .dp-public-header__link {
+  width: auto !important;
+  max-width: none !important;
+  white-space: nowrap !important;
+}
+
+/* Footer & copyright di Figma absolute + top besar → gap setelah konten dipendekkan */
+.dp-detail.PERPUSTAKAAN-UM .footer {
+  position: relative !important;
+  top: auto !important;
+  left: auto !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  margin-top: clamp(1.5rem, 4vw, 2.5rem) !important;
+  padding-left: clamp(1rem, 4vw, 2.5rem) !important;
+  padding-right: clamp(1rem, 4vw, 2.5rem) !important;
+  flex-wrap: wrap !important;
+  gap: clamp(1.5rem, 4vw, 3rem) !important;
+  justify-content: flex-start !important;
+  align-items: flex-start !important;
+  box-sizing: border-box;
+}
+
+.dp-detail.PERPUSTAKAAN-UM .copyright {
+  position: relative !important;
+  top: auto !important;
+  left: auto !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  height: auto !important;
+  box-sizing: border-box;
+}
+
+.dp-detail.PERPUSTAKAAN-UM .frame-36 {
+  width: 100% !important;
+  max-width: 100% !important;
+  box-sizing: border-box;
+}
+
+.dp-detail .frame {
+  flex-wrap: wrap;
+  width: 100% !important;
+  max-width: 100%;
+}
+
+.dp-detail .text-wrapper,
+.dp-detail .div {
+  width: auto !important;
+  max-width: 100% !important;
+  word-break: break-word;
+}
+
+.dp-detail .frame-2 {
+  width: 100% !important;
+}
+
+.dp-detail .text-wrapper-2,
+.dp-detail #dp-title {
+  width: auto !important;
+  max-width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+}
+
+.dp-detail .IMG {
+  width: min(100%, 720px) !important;
+  height: auto !important;
+  max-height: 320px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.dp-detail .frame-3,
+.dp-detail.PERPUSTAKAAN-UM .frame-3 {
+  width: 100% !important;
+  max-width: 100%;
+  height: auto !important;
+  min-height: 0 !important;
+  align-self: flex-start !important;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.dp-detail .frame-4 {
+  width: 100% !important;
+}
+
+/* Tetap dua sisi seperti template Figma: daftar info | blok peta (bukan stack lalu row) */
+.dp-detail .frame-5,
+.dp-detail.PERPUSTAKAAN-UM .frame-5 {
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: nowrap !important;
+  align-items: flex-start !important;
+  height: auto !important;
+  min-height: 0 !important;
+  gap: 25px !important;
+  width: 100% !important;
+}
+
+.dp-detail .frame-6,
+.dp-detail.PERPUSTAKAAN-UM .frame-6 {
+  flex: 1 1 58% !important;
+  width: auto !important;
+  min-width: min(100%, 820px) !important;
+  max-width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+}
+
+.dp-detail .group,
+.dp-detail.PERPUSTAKAAN-UM .group {
+  flex: 1 1 38% !important;
+  width: auto !important;
+  min-width: 260px !important;
+  max-width: 460px !important;
+}
+
+/* Setiap baris definisi: label | nilai — grid responsif */
+.dp-detail .frame-6 > div {
+  display: grid !important;
+  grid-template-columns: minmax(11rem, 17rem) minmax(0, 1fr) !important;
+  align-items: stretch !important;
+  width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  gap: 0 !important;
+  box-sizing: border-box;
+}
+
+.dp-detail .frame-6 > div > dt,
+.dp-detail .frame-6 > div > dd {
+  display: flex !important;
+  align-items: flex-start !important;
+  width: auto !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  height: auto !important;
+  min-height: 0 !important;
+  padding: 0.65rem 0.85rem !important;
+  box-sizing: border-box;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.dp-detail .frame-6 > div > dd {
+  flex-direction: column;
+  align-items: stretch !important;
+}
+
+.dp-detail .text-wrapper-3,
+.dp-detail .text-wrapper-4,
+.dp-detail .text-wrapper-9,
+.dp-detail .text-wrapper-12 {
+  width: auto !important;
+  max-width: 100% !important;
+  margin-right: 0 !important;
+  white-space: normal !important;
+  word-break: break-word;
+}
+
+.dp-detail .flexcontainer-wrapper,
+.dp-detail .frame-11,
+.dp-detail .frame-13,
+.dp-detail .frame-17,
+.dp-detail .frame-20,
+.dp-detail .frame-23,
+.dp-detail .frame-26,
+.dp-detail .frame-29 {
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  height: auto !important;
+  min-height: 0 !important;
+  gap: 0.5rem !important;
+  overflow-x: hidden;
+}
+
+.dp-detail .flexcontainer {
+  width: 100% !important;
+  max-width: 100% !important;
+  height: auto !important;
+}
+
+.dp-detail .text,
+.dp-detail .span,
+.dp-detail .p {
+  width: 100% !important;
+  max-width: 100% !important;
+  height: auto !important;
+  white-space: normal !important;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+  line-height: 1.45;
+}
+
+/* Hanya tautan di konten artikel — jangan sentuh nav/header (.header a) */
+.dp-detail article.frame-3 a,
+.dp-detail dl.frame-6 a {
+  width: 100% !important;
+  max-width: 100% !important;
+  height: auto !important;
+  white-space: normal !important;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+  line-height: 1.45;
+  display: inline-block;
+  box-sizing: border-box;
+}
+
+.dp-detail .text-wrapper-5,
+.dp-detail .text-wrapper-6,
+.dp-detail .text-wrapper-7,
+.dp-detail .text-wrapper-8,
+.dp-detail .text-wrapper-10,
+.dp-detail .text-wrapper-11,
+.dp-detail .text-wrapper-13,
+.dp-detail .text-wrapper-14,
+.dp-detail .text-wrapper-15 {
+  width: auto !important;
+  max-width: 100% !important;
+  white-space: normal !important;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+.dp-detail .frame-6 ul {
+  margin: 0;
+  padding-left: 1.1rem;
+  max-width: 100%;
+}
+
+.dp-detail .frame-6 li {
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+.dp-detail .maps-full-map-wrapper,
+.dp-detail.PERPUSTAKAAN-UM .maps-full-map-wrapper,
+.dp-detail .dp-map-panel {
+  border-radius: 12px;
+  overflow: hidden;
+  min-height: 0 !important;
+  position: relative !important;
+  top: auto !important;
+  left: auto !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  height: auto !important;
+}
+
+.dp-detail .maps-full-map,
+.dp-detail.PERPUSTAKAAN-UM .maps-full-map {
+  width: 100% !important;
+  max-width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+}
+
+.dp-detail .dp-map-panel:has(#dp-map-iframe:not([style*='display: none'])) {
+  min-height: 240px !important;
+}
+
+.dp-detail .maps-full-map-wrapper iframe,
+.dp-detail #dp-map-iframe {
+  min-height: 240px;
+  max-width: 100%;
+}
+
+.dp-detail .dp-map-panel #dp-map-fallback {
+  padding: 1rem 1.25rem !important;
+}
+
+.dp-detail .dp-updated-row,
+.dp-detail.PERPUSTAKAAN-UM .dp-updated-row {
+  position: relative !important;
+  top: auto !important;
+  left: auto !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 0.6rem !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  margin: clamp(1rem, 3vw, 1.5rem) 0 0 !important;
+  padding: 0.75rem 1rem !important;
+  border: 1px solid rgba(15, 23, 42, 0.12);
+  border-radius: 8px;
+  background: #f8fafc;
+  box-sizing: border-box;
+}
+
+.dp-detail .dp-updated-row .mdi-reload {
+  position: static !important;
+  width: 20px !important;
+  height: 20px !important;
+  flex: 0 0 20px !important;
+}
+
+.dp-detail .dp-updated-row .text-wrapper-20 {
+  position: static !important;
+  width: auto !important;
+  max-width: 100% !important;
+  height: auto !important;
+  margin: 0 !important;
+  color: #334155;
+  line-height: 1.4;
+}
+
+@media (max-width: 640px) {
+  .dp-detail .frame-6 > div {
+    grid-template-columns: 1fr !important;
+  }
+
+  .dp-detail .frame-6 > div > dt {
+    border-radius: 5px 5px 0 0 !important;
+    min-height: 0 !important;
+  }
+
+  .dp-detail .frame-6 > div > dd {
+    border-radius: 0 0 5px 5px !important;
+  }
+}
+/* ==========================================
+   FIX DETAIL PERPUSTAKAAN
+   Tinggi row mengikuti isi konten
+   ========================================== */
+
+/* Row tabel detail */
+.dp-detail .frame-6 > div {
+  display: grid !important;
+  grid-template-columns: minmax(11rem, 17rem) minmax(0, 1fr) !important;
+  width: 100% !important;
+  height: auto !important;
+  min-height: 44px !important;
+  align-items: stretch !important;
+}
+
+/* Label dan Value */
+.dp-detail .frame-6 > div > dt,
+.dp-detail .frame-6 > div > dd {
+  display: flex !important;
+  align-items: flex-start !important;
+  width: auto !important;
+  min-width: 0 !important;
+  height: auto !important;
+  min-height: 44px !important;
+  padding: 10px 14px !important;
+  box-sizing: border-box !important;
+  overflow-wrap: anywhere !important;
+  word-break: break-word !important;
+}
+
+/* Value column */
+.dp-detail .frame-6 > div > dd {
+  flex-direction: column !important;
+}
+
+/* Semua wrapper value */
+.dp-detail .flexcontainer-wrapper,
+.dp-detail .frame-11,
+.dp-detail .frame-13,
+.dp-detail .frame-17,
+.dp-detail .frame-20,
+.dp-detail .frame-23,
+.dp-detail .frame-26,
+.dp-detail .frame-29 {
+  width: 100% !important;
+  height: auto !important;
+  min-height: 44px !important;
+  max-width: 100% !important;
+}
+
+/* Text panjang */
+.dp-detail .text,
+.dp-detail .span,
+.dp-detail .p,
+.dp-detail .text-wrapper-5,
+.dp-detail .text-wrapper-6,
+.dp-detail .text-wrapper-7,
+.dp-detail .text-wrapper-8,
+.dp-detail .text-wrapper-10,
+.dp-detail .text-wrapper-11,
+.dp-detail .text-wrapper-13,
+.dp-detail .text-wrapper-14,
+.dp-detail .text-wrapper-15 {
+  display: block !important;
+  width: 100% !important;
+  height: auto !important;
+  white-space: normal !important;
+  word-break: break-word !important;
+  overflow-wrap: anywhere !important;
+  line-height: 1.5 !important;
+}
+
+/* LIST VALUE — markup dp-detail-list (tanpa class Figma flexcontainer-2 / .text) */
+.dp-detail .dp-detail-list {
+  list-style: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  display: block !important;
+}
+
+.dp-detail .dp-detail-list li {
+  display: block !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  min-height: 0 !important;
+  height: auto !important;
+  line-height: 1.1 !important;
+  font-family: "Roboto-SemiBold", Helvetica, Arial, sans-serif !important;
+  font-weight: 600 !important;
+  font-size: 1rem !important;
+  color: #555555 !important;
+  overflow-wrap: anywhere !important;
+  word-break: break-word !important;
+}
+
+.dp-detail .dp-detail-list li + li {
+  margin-top: 0 !important;
+}
+
+.dp-detail .dp-detail-list__single {
+  margin: 0 !important;
+  padding: 0 !important;
+  line-height: 1.35 !important;
+  font-family: "Roboto-SemiBold", Helvetica, Arial, sans-serif !important;
+  font-weight: 600 !important;
+  font-size: 1rem !important;
+  color: #555555 !important;
+}
+
+.dp-detail .frame-6 .frame-18 {
+  height: auto !important;
+  min-height: 0 !important;
+  align-items: stretch !important;
+}
+
+.dp-detail.PERPUSTAKAAN-UM .frame-18 {
+  height: auto !important;
+  min-height: 0 !important;
+  align-items: stretch !important;
+}
+
+.dp-detail.PERPUSTAKAAN-UM .frame-22,
+.dp-detail.PERPUSTAKAAN-UM .frame-23 {
+  height: auto !important;
+  min-height: 44px !important;
+  gap: 0 !important;
+  align-items: flex-start !important;
+}
+
+.dp-detail .frame-6 .frame-18 > .frame-22,
+.dp-detail .frame-6 .frame-18 > dt.frame-22 {
+  height: auto !important;
+  min-height: 44px !important;
+  align-items: flex-start !important;
+  align-self: stretch !important;
+  padding-top: 10px !important;
+  padding-bottom: 10px !important;
+}
+
+.dp-detail .frame-6 .frame-18 > #dp-layanan,
+.dp-detail .frame-6 .frame-18 > dd.frame-23 {
+  height: auto !important;
+  min-height: 44px !important;
+  align-items: flex-start !important;
+  align-self: stretch !important;
+  gap: 0 !important;
+  padding: 10px 16px !important;
+}
+
+.dp-detail #dp-jenis-koleksi,
+.dp-detail #dp-layanan,
+.dp-detail #dp-jam-buka,
+.dp-detail #dp-fasilitas {
+  display: block !important;
+  height: auto !important;
+  min-height: 44px !important;
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+  align-items: flex-start !important;
+  gap: 0 !important;
+}
+
+.dp-detail dd#dp-layanan.frame-23,
+.dp-detail #dp-jenis-koleksi.frame-11,
+.dp-detail #dp-fasilitas.frame-23 {
+  height: auto !important;
+  min-height: 44px !important;
+  align-items: flex-start !important;
+  gap: 0 !important;
+  padding: 10px 16px !important;
+}
+
+/* Legacy flexcontainer-2 fallback */
+.dp-detail .flexcontainer-2,
+.dp-detail #dp-layanan .flexcontainer-2,
+.dp-detail #dp-jenis-koleksi .flexcontainer-2,
+.dp-detail #dp-fasilitas .flexcontainer-2 {
+  width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  gap: 0 !important;
+  display: block !important;
+  list-style: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.dp-detail .flexcontainer-2 li,
+.dp-detail .flexcontainer-2 .text,
+.dp-detail #dp-layanan .text,
+.dp-detail #dp-jenis-koleksi .text,
+.dp-detail #dp-fasilitas .text {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  min-height: 0 !important;
+  height: auto !important;
+  line-height: 1.25 !important;
+}
+
+.dp-detail .flexcontainer-2 .span,
+.dp-detail #dp-layanan .span,
+.dp-detail #dp-jenis-koleksi .span,
+.dp-detail #dp-fasilitas .span {
+  display: inline !important;
+  line-height: 1.25 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+/* Item list */
+.dp-detail #dp-jenis-koleksi > *,
+.dp-detail #dp-layanan > *,
+.dp-detail #dp-jam-buka > *,
+.dp-detail #dp-fasilitas > * {
+  margin: 0 !important;
+  padding: 0 !important;
+  min-height: auto !important;
+  height: auto !important;
+}
+
+/* Link panjang */
+.dp-detail article.frame-3 a,
+.dp-detail dl.frame-6 a {
+  display: inline-block !important;
+  width: auto !important;
+  max-width: 100% !important;
+  white-space: normal !important;
+  word-break: break-word !important;
+  overflow-wrap: anywhere !important;
+}
+
+/* Mobile */
+@media (max-width: 640px) {
+  .dp-detail .frame-6 > div {
+    grid-template-columns: 1fr !important;
+  }
+
+  .dp-detail .frame-6 > div > dt,
+  .dp-detail .frame-6 > div > dd {
+    min-height: auto !important;
+  }
+}
+
+/* Lebarkan sel label/value — override lebar tetap dari styleperpusum.css */
+.dp-detail .frame-6 > div > dt,
+.dp-detail .frame-6 > div > dd,
+.dp-detail .frame-6 > div > dt > *,
+.dp-detail .frame-6 > div > dd > * {
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  height: auto !important;
+  min-height: 0 !important;
+}
+
+.dp-detail .frame-6 .frame-8,
+.dp-detail .frame-6 .frame-10,
+.dp-detail .frame-6 .frame-12,
+.dp-detail .frame-6 .frame-22,
+.dp-detail .frame-6 .frame-25,
+.dp-detail .frame-6 .flexcontainer-wrapper,
+.dp-detail .frame-6 .frame-11,
+.dp-detail .frame-6 .frame-13,
+.dp-detail .frame-6 .frame-17,
+.dp-detail .frame-6 .frame-20,
+.dp-detail .frame-6 .frame-23,
+.dp-detail .frame-6 .frame-26,
+.dp-detail .frame-6 .frame-29 {
+  width: 100% !important;
+  max-width: 100% !important;
+  padding: 10px 16px !important;
+}
+
+.dp-detail .frame-6 .text-wrapper-3,
+.dp-detail .frame-6 .text-wrapper-4,
+.dp-detail .frame-6 .text-wrapper-9,
+.dp-detail .frame-6 .text-wrapper-12 {
+  width: 100% !important;
+  max-width: 100% !important;
+  font-size: 1rem !important;
+}
+
+@media (max-width: 1100px) {
+  .dp-detail .frame-5,
+  .dp-detail.PERPUSTAKAAN-UM .frame-5 {
+    flex-wrap: wrap !important;
+  }
+
+  .dp-detail .frame-6,
+  .dp-detail.PERPUSTAKAAN-UM .frame-6,
+  .dp-detail .group,
+  .dp-detail.PERPUSTAKAAN-UM .group {
+    flex: 1 1 100% !important;
+    min-width: 100% !important;
+    max-width: 100% !important;
+  }
+}

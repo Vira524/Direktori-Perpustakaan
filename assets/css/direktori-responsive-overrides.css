@@ -1,0 +1,1053 @@
+/**
+ * Override layout Anima untuk bar filter — tampilan modern, responsif, tanpa area biru kosong berlebihan.
+ * Muat SETELAH stylenew.css / stylefilter.css
+ */
+@import url('public-footer.css');
+
+/* ——— Layout alur dokumen: footer di bawah konten (bukan absolute Figma) ——— */
+.BERANDA,
+.FILTER-UNIV,
+.TENTANG,
+.PERPUSTAKAAN-UM {
+  display: flex !important;
+  flex-direction: column !important;
+  min-height: 100vh !important;
+  min-width: 0 !important;
+  height: auto !important;
+  overflow: visible !important;
+}
+
+.BERANDA .rectangle,
+.FILTER-UNIV .rectangle,
+.TENTANG .rectangle,
+.PERPUSTAKAAN-UM .rectangle {
+  display: none !important;
+}
+
+.BERANDA .group-wrapper,
+.BERANDA .frame-10.dp-filter-strip,
+.BERANDA .kategori,
+.FILTER-UNIV .frame,
+.FILTER-UNIV .div.dp-filter-strip,
+.FILTER-UNIV .kategori,
+.TENTANG .kategori,
+.TENTANG main.kategori {
+  position: relative !important;
+  top: auto !important;
+  left: auto !important;
+  right: auto !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  flex-shrink: 0;
+  box-sizing: border-box;
+}
+
+.BERANDA .group-wrapper,
+.FILTER-UNIV .frame {
+  padding-top: 99px !important;
+}
+
+/* Hero banner beranda & direktori — lebar penuh, responsif */
+.BERANDA .group,
+.FILTER-UNIV .group {
+  position: relative !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  height: auto !important;
+  min-height: clamp(220px, 29.4vw, 424px) !important;
+  aspect-ratio: 1440 / 424;
+}
+
+.BERANDA .tugu-malang-wrapper,
+.FILTER-UNIV .tugu-malang-wrapper {
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  display: flex !important;
+  background-color: #01388c !important;
+}
+
+.BERANDA .tugu-malang,
+.FILTER-UNIV .tugu-malang {
+  width: 100% !important;
+  height: 100% !important;
+  max-width: 100% !important;
+  object-fit: cover !important;
+  aspect-ratio: auto !important;
+}
+
+.BERANDA .group .text,
+.FILTER-UNIV .group .text {
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: 100% !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: clamp(1rem, 4vw, 2.5rem) !important;
+  box-sizing: border-box !important;
+  pointer-events: none;
+}
+
+.BERANDA .text-wrapper-4,
+.FILTER-UNIV .text-wrapper {
+  width: 100% !important;
+  max-width: 72rem !important;
+  height: auto !important;
+  margin: 0 !important;
+  font-size: clamp(1.35rem, 3.5vw, 3.125rem) !important;
+  line-height: 1.2 !important;
+  text-align: center !important;
+}
+
+/* Halaman login — area abu-abu penuh + kartu di tengah (pict2) */
+.BERANDA--login .dp-login-page {
+  flex: 1 1 auto !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 100% !important;
+  min-height: calc(100vh - 99px) !important;
+  padding: calc(99px + clamp(2rem, 4vw, 3rem)) var(--dp-site-gutter, clamp(1rem, 4vw, 6.25rem))
+    clamp(2rem, 4vw, 3rem) !important;
+  background-color: #c8c8c8 !important;
+  box-sizing: border-box !important;
+}
+
+.BERANDA--login .dp-login-page .dp-site-shell {
+  display: flex !important;
+  justify-content: center !important;
+  width: 100% !important;
+  max-width: var(--dp-site-max, 1240px) !important;
+}
+
+.BERANDA--login .login-panel {
+  width: 100%;
+  max-width: 360px;
+  background: #ffffff;
+  border-radius: 6px;
+  box-shadow: 0 2px 16px rgba(0, 0, 0, 0.15);
+  padding: 1.75rem 2rem 2rem;
+  box-sizing: border-box;
+  font-family: "Roboto-Medium", Helvetica, Arial, sans-serif;
+  font-weight: 500;
+  color: #555555;
+}
+
+.BERANDA--login .login-panel__brand {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.BERANDA--login .login-panel__brand-icon {
+  display: block;
+  width: 48px;
+  height: 48px;
+  margin: 0;
+  border-radius: 50%;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.BERANDA--login .login-panel__brand h1 {
+  margin: 0;
+  padding: 0;
+  color: #002b6a;
+  font-family: "Roboto-Bold", Helvetica, Arial, sans-serif;
+  font-size: 1.6rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.BERANDA--login .login-panel__rule {
+  border: 0;
+  border-top: 1px solid #cccccc;
+  margin: 0 0 1.5rem;
+}
+
+.BERANDA--login .login-panel label {
+  display: block;
+  margin-bottom: 0.35rem;
+  color: #002b6a;
+  font-family: "Roboto-Bold", Helvetica, Arial, sans-serif;
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.BERANDA--login .login-panel .form-group {
+  margin-bottom: 1.1rem;
+}
+
+.BERANDA--login .login-panel .dp-login-input {
+  display: block;
+  width: 100%;
+  height: 42px;
+  padding: 0.5rem 0.75rem;
+  border-radius: 4px;
+  border: 1px solid #cccccc;
+  box-sizing: border-box;
+  font-size: 1rem;
+  font-family: "Roboto-Medium", Helvetica, Arial, sans-serif;
+  font-weight: 500;
+  color: #555555;
+}
+
+.BERANDA--login .login-panel .dp-login-input::placeholder {
+  font-family: "Roboto-Medium", Helvetica, Arial, sans-serif;
+  font-weight: 500;
+  color: #999999;
+}
+
+.BERANDA--login .login-panel .dp-login-input:focus {
+  outline: 2px solid #367fa9;
+  outline-offset: 1px;
+  border-color: #367fa9;
+}
+
+.BERANDA--login .login-panel .alert-danger {
+  padding: 0.75rem 1rem;
+  margin-bottom: 1rem;
+  background: #f2dede;
+  border: 1px solid #ebccd1;
+  color: #a94442;
+  border-radius: 4px;
+  font-size: 0.95rem;
+  font-family: "Roboto-Medium", Helvetica, Arial, sans-serif;
+  font-weight: 500;
+}
+
+.BERANDA--login .login-panel__submit {
+  display: block;
+  width: 100%;
+  margin-top: 1.25rem;
+  padding: 0.75rem 1rem;
+  border: 0;
+  border-radius: 4px;
+  background-color: #002b6a;
+  color: #ffffff;
+  font-family: "Roboto-Bold", Helvetica, Arial, sans-serif;
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.BERANDA--login .login-panel__submit:hover {
+  background-color: #001f4d;
+}
+
+.BERANDA--login .login-panel .alert {
+  margin-bottom: 1rem;
+}
+
+.TENTANG .kategori,
+.TENTANG main.kategori {
+  padding-top: calc(99px + clamp(1rem, 3vw, 2rem)) !important;
+  padding-bottom: clamp(1rem, 3vw, 2rem) !important;
+  padding-left: var(--dp-site-gutter, clamp(1rem, 4vw, 6.25rem)) !important;
+  padding-right: var(--dp-site-gutter, clamp(1rem, 4vw, 6.25rem)) !important;
+}
+
+/* Container bersama header & footer — tepi kiri/kanan selaras */
+.dp-site-shell {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: clamp(0.75rem, 3vw, 2rem) !important;
+  width: 100% !important;
+  max-width: var(--dp-site-max, 1240px) !important;
+  margin-inline: auto !important;
+  min-width: 0 !important;
+  box-sizing: border-box !important;
+}
+
+/* Konten utama — inset sama dengan header/footer shell */
+.BERANDA .kategori,
+.FILTER-UNIV .kategori,
+.TENTANG .kategori,
+.TENTANG main.kategori {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  padding-left: var(--dp-site-gutter, clamp(1rem, 4vw, 6.25rem)) !important;
+  padding-right: var(--dp-site-gutter, clamp(1rem, 4vw, 6.25rem)) !important;
+  box-sizing: border-box !important;
+}
+
+.BERANDA .kategori > *,
+.FILTER-UNIV .kategori > *,
+.TENTANG .kategori > *,
+.TENTANG main.kategori > * {
+  width: 100% !important;
+  max-width: var(--dp-site-max, 1240px) !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  box-sizing: border-box !important;
+}
+
+.BERANDA .header,
+.FILTER-UNIV .header,
+.TENTANG .header,
+.PERPUSTAKAAN-UM .header,
+.dp-public-header {
+  order: -1;
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  z-index: 1000 !important;
+  pointer-events: auto !important;
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 0 !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  height: auto !important;
+  min-height: 99px !important;
+  padding: 0.75rem var(--dp-site-gutter, clamp(1rem, 4vw, 6.25rem)) !important;
+  background-color: #ffffff !important;
+  box-shadow: 0 4px 4px rgba(0, 0, 0, 0.25) !important;
+  box-sizing: border-box !important;
+}
+
+.BERANDA .logo-2,
+.FILTER-UNIV .logo-2,
+.TENTANG .logo-2,
+.PERPUSTAKAAN-UM .logo-2,
+.dp-public-header__logos {
+  flex: 0 1 auto !important;
+  min-width: 0 !important;
+  max-width: fit-content !important;
+  flex-wrap: wrap !important;
+  height: auto !important;
+  margin: 0 !important;
+  margin-right: auto !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  gap: clamp(0.35rem, 1.5vw, 0.85rem) !important;
+}
+
+.BERANDA .logo-2 img,
+.FILTER-UNIV .logo-2 img,
+.TENTANG .logo-2 img,
+.TENTANG .logo-2 .img,
+.PERPUSTAKAAN-UM .logo-2 img,
+.dp-public-header__logo {
+  max-height: 3rem !important;
+  width: auto !important;
+  object-fit: contain !important;
+}
+
+.BERANDA header nav,
+.FILTER-UNIV header nav,
+.TENTANG header nav,
+.PERPUSTAKAAN-UM header nav,
+.BERANDA .frame-27,
+.FILTER-UNIV .frame-38,
+.TENTANG nav.frame-10,
+.dp-public-header__nav {
+  display: flex !important;
+  flex: 0 1 auto !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  justify-content: flex-end !important;
+  gap: clamp(0.75rem, 2.5vw, 1.75rem) !important;
+  min-width: 0 !important;
+  max-width: 100% !important;
+  position: relative !important;
+  width: auto !important;
+  height: auto !important;
+  margin-left: auto !important;
+  margin-right: var(--dp-header-nav-offset, 1.25rem) !important;
+  flex-shrink: 1 !important;
+}
+
+[data-dp-header-mount],
+[data-dp-footer-mount],
+.dp-public-footer,
+.dp-public-footer__copyright {
+  position: relative !important;
+  top: auto !important;
+  left: auto !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  flex-shrink: 0;
+}
+
+[data-dp-header-mount] {
+  order: -1;
+  min-height: 0;
+}
+
+.dp-public-footer {
+  margin-top: auto !important;
+  margin-inline: auto !important;
+  padding-inline: var(--dp-site-gutter, clamp(1rem, 4vw, 6.25rem)) !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: stretch !important;
+  box-sizing: border-box !important;
+}
+
+.dp-public-footer .dp-site-shell.dp-public-footer__grid {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  justify-content: stretch !important;
+  align-items: start !important;
+  width: 100% !important;
+  max-width: var(--dp-site-max, 1240px) !important;
+  margin-inline: auto !important;
+  gap: clamp(1.25rem, 3vw, 3rem) !important;
+}
+
+.dp-public-footer__grid {
+  width: 100% !important;
+  max-width: var(--dp-site-max, 1240px) !important;
+  margin-inline: auto !important;
+  box-sizing: border-box !important;
+}
+
+.dp-public-footer__copyright {
+  margin-inline: auto !important;
+  box-sizing: border-box !important;
+}
+
+/* ——— Beranda: panel filter ——— */
+.BERANDA .frame-10.dp-filter-strip,
+.BERANDA .frame-10 {
+  height: auto !important;
+  min-height: 0 !important;
+  width: 100% !important;
+  max-width: 100vw !important;
+  padding: clamp(1rem, 3vw, 1.75rem) var(--dp-site-gutter, clamp(1rem, 4vw, 6.25rem)) !important;
+  box-sizing: border-box;
+  align-items: stretch !important;
+}
+
+.BERANDA .frame-23.beranda-filter-bar,
+.FILTER-UNIV .frame-12.dir-filter-bar,
+.FILTER-UNIV .frame-12.beranda-filter-bar {
+  display: grid !important;
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  align-items: stretch !important;
+  gap: clamp(0.65rem, 2vw, 1rem) !important;
+  width: 100% !important;
+  max-width: var(--dp-site-max, 1240px) !important;
+  margin: 0 auto !important;
+  padding: clamp(0.85rem, 2.5vw, 1.15rem) clamp(1rem, 3vw, 1.35rem) !important;
+  box-sizing: border-box;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 16px;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12);
+}
+
+.BERANDA .beranda-db-select,
+.BERANDA .beranda-db-search,
+.FILTER-UNIV .dir-db-select,
+.FILTER-UNIV .dir-db-search,
+.FILTER-UNIV .beranda-db-select,
+.FILTER-UNIV .beranda-db-search {
+  width: 100% !important;
+  min-width: 0 !important;
+  max-width: 100% !important;
+  font-size: clamp(0.95rem, 1.8vw, 1.1rem) !important;
+  padding: 0.65rem 1rem !important;
+  border-radius: 12px !important;
+  border: 1px solid rgba(0, 0, 0, 0.08) !important;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+}
+
+.BERANDA .beranda-search-row,
+.FILTER-UNIV .dir-search-row,
+.FILTER-UNIV .beranda-search-row {
+  width: 100% !important;
+  min-width: 0 !important;
+}
+
+.BERANDA .beranda-search-row .beranda-db-search,
+.FILTER-UNIV .dir-search-row .dir-db-search,
+.FILTER-UNIV .beranda-search-row .beranda-db-search {
+  width: 100% !important;
+}
+
+/* ——— Halaman direktori (FILTER-UNIV): strip biru + kontrol ——— */
+.FILTER-UNIV .div.dp-filter-strip,
+.FILTER-UNIV .div:has(.dir-filter-bar) {
+  height: auto !important;
+  min-height: 0 !important;
+  width: 100% !important;
+  max-width: 100vw !important;
+  padding: clamp(1rem, 3vw, 1.75rem) var(--dp-site-gutter, clamp(1rem, 4vw, 6.25rem)) !important;
+  box-sizing: border-box;
+  align-items: stretch !important;
+}
+
+
+@supports not selector(:has(*)) {
+  .FILTER-UNIV .div {
+    height: auto !important;
+    min-height: 0 !important;
+    padding: clamp(1rem, 3vw, 1.75rem) var(--dp-site-gutter, clamp(1rem, 4vw, 6.25rem)) !important;
+  }
+}
+
+/* Pesan grid kosong (halaman direktori) */
+.dp-empty-grid {
+  padding: 1rem 1.25rem;
+  margin: 0;
+  font-family: "Roboto-Medium", Helvetica, sans-serif;
+  font-size: 1rem;
+  color: #002b6a;
+  text-align: center;
+}
+
+.FILTER-UNIV .dp-empty-grid {
+  width: 100%;
+  max-width: 40rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+html,
+body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+}
+
+.sr-only {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+}
+
+header nav a.is-active,
+header nav a[aria-current="page"],
+.header nav a.is-active,
+.header nav a[aria-current="page"],
+.dp-public-header__link.is-active,
+.dp-public-header__link[aria-current="page"],
+.TENTANG nav.frame-10 a.is-active,
+.TENTANG nav.frame-10 a[aria-current="page"] {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 0.65rem 1.5rem !important;
+  background-color: #002b6a !important;
+  border-radius: 20px !important;
+  color: #ffffff !important;
+  font-family: "Roboto-Black", "Roboto-Bold", Helvetica, Arial, sans-serif !important;
+  font-weight: 900 !important;
+  text-decoration: none !important;
+  white-space: nowrap;
+}
+
+header nav a:not(.is-active):not([aria-current="page"]),
+.header nav a:not(.is-active):not([aria-current="page"]),
+.dp-public-header__link:not(.is-active):not([aria-current="page"]),
+.TENTANG nav.frame-10 a:not(.is-active):not([aria-current="page"]) {
+  color: #002b6a !important;
+  font-family: "Roboto-Bold", Helvetica, Arial, sans-serif !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+}
+
+header nav,
+.header nav,
+.dp-public-header__nav {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  gap: 0.75rem 1.75rem !important;
+}
+
+.dp-filter-actions,
+.dp-filter-button {
+  display: none !important;
+}
+
+.dp-page-btn:focus-visible,
+.social-icon-link:focus-visible {
+  outline: 3px solid #facc15;
+  outline-offset: 3px;
+}
+
+.social-icon-list,
+.static-social-icons {
+  display: flex !important;
+  position: relative !important;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+  margin-top: 0.55rem;
+  width: 100% !important;
+  height: auto !important;
+  min-height: 34px;
+}
+
+.social-icon-link {
+  display: inline-flex;
+  width: 34px;
+  height: 34px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #ffffff;
+  border: 1px solid rgba(15, 23, 42, 0.16);
+  text-decoration: none;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.12);
+}
+
+.social-icon-link img {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+}
+
+.social-icon-text {
+  color: #004b8d;
+  font-weight: 700;
+  font-size: 1rem;
+  line-height: 1;
+}
+
+.dp-pagination {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+  width: 100%;
+  margin: clamp(1rem, 3vw, 1.75rem) auto 0;
+}
+
+.dp-page-btn,
+.dp-page-gap {
+  min-width: 40px;
+  min-height: 40px;
+  padding: 0.55rem 0.75rem;
+  border-radius: 8px;
+  border: 1px solid rgba(15, 23, 42, 0.18);
+  background: #ffffff;
+  color: #0f172a;
+  font: inherit;
+  line-height: 1;
+}
+
+.dp-page-btn {
+  cursor: pointer;
+}
+
+.dp-page-btn.is-active {
+  border-color: #004b8d;
+  background: #004b8d;
+  color: #ffffff;
+}
+
+.dp-page-btn:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+.dp-page-gap {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-color: transparent;
+  background: transparent;
+}
+
+.BERANDA header nav a,
+.FILTER-UNIV header nav a,
+.TENTANG header nav a,
+.TENTANG nav.frame-10 a,
+.dp-public-header__link {
+  position: relative !important;
+  z-index: 1001 !important;
+  pointer-events: auto !important;
+  font-family: "Roboto-Bold", Helvetica, Arial, sans-serif !important;
+  font-weight: 700 !important;
+  font-size: 1rem !important;
+  line-height: 1.3 !important;
+}
+
+.FILTER-UNIV,
+.BERANDA,
+.TENTANG,
+.PERPUSTAKAAN-UM {
+  width: 100% !important;
+  min-width: 0 !important;
+  overflow: visible !important;
+}
+
+.BERANDA .kategori,
+.FILTER-UNIV .kategori {
+  padding-top: clamp(1.5rem, 4vw, 3rem) !important;
+  padding-bottom: clamp(1.5rem, 4vw, 3rem) !important;
+}
+
+.FILTER-UNIV .frame-22,
+.BERANDA #beranda-jenis-cards {
+  width: 100% !important;
+  max-width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+}
+
+.FILTER-UNIV .total-2,
+.BERANDA .total {
+  display: grid !important;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)) !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  gap: clamp(1rem, 2.5vw, 1.5rem) !important;
+  align-items: stretch !important;
+}
+
+.dp-card,
+.dp-jenis-card {
+  width: 100% !important;
+  max-width: 100% !important;
+  height: auto !important;
+  min-height: 100% !important;
+  overflow: hidden !important;
+  box-sizing: border-box;
+}
+
+.dp-card .img-2,
+.dp-jenis-card .IMG,
+.dp-jenis-card .img-2 {
+  width: 100% !important;
+  height: clamp(150px, 24vw, 220px) !important;
+  object-fit: cover !important;
+}
+
+.dp-card-location {
+  margin: 0 0 0.35rem;
+  color: #475569;
+  font-size: 0.9rem;
+  line-height: 1.35;
+}
+
+body.snn-bigger-text-medium,
+body.snn-bigger-text-medium input,
+body.snn-bigger-text-medium select,
+body.snn-bigger-text-medium button {
+  font-size: 110% !important;
+}
+
+body.snn-bigger-text-large,
+body.snn-bigger-text-large input,
+body.snn-bigger-text-large select,
+body.snn-bigger-text-large button {
+  font-size: 120% !important;
+}
+
+body.snn-bigger-text-xlarge,
+body.snn-bigger-text-xlarge input,
+body.snn-bigger-text-xlarge select,
+body.snn-bigger-text-xlarge button {
+  font-size: 130% !important;
+}
+
+body.snn-high-contrast-medium .BERANDA,
+body.snn-high-contrast-medium .FILTER-UNIV,
+body.snn-high-contrast-medium .TENTANG,
+body.snn-high-contrast-medium .PERPUSTAKAAN-UM,
+body.snn-high-contrast-high .BERANDA,
+body.snn-high-contrast-high .FILTER-UNIV,
+body.snn-high-contrast-high .TENTANG,
+body.snn-high-contrast-high .PERPUSTAKAAN-UM,
+body.snn-high-contrast-ultra .BERANDA,
+body.snn-high-contrast-ultra .FILTER-UNIV,
+body.snn-high-contrast-ultra .TENTANG,
+body.snn-high-contrast-ultra .PERPUSTAKAAN-UM {
+  background: #000 !important;
+  color: #fff !important;
+}
+
+body.snn-high-contrast-medium a,
+body.snn-high-contrast-high a,
+body.snn-high-contrast-ultra a {
+  color: #ffe45e !important;
+}
+
+html.snn-filter-grayscale body > *:not(#snn-accessibility-widget-container),
+html.snn-saturation-none body > *:not(#snn-accessibility-widget-container) {
+  filter: grayscale(100%) !important;
+}
+
+.BERANDA .header,
+.FILTER-UNIV .header,
+.TENTANG .header,
+.PERPUSTAKAAN-UM .header {
+  max-width: 100% !important;
+  box-sizing: border-box;
+}
+
+.BERANDA .logo-2,
+.FILTER-UNIV .logo-2,
+.TENTANG .logo-2,
+.PERPUSTAKAAN-UM .logo-2,
+.BERANDA .logo,
+.FILTER-UNIV .logo,
+.TENTANG .logo,
+.PERPUSTAKAAN-UM .logo {
+  min-width: 0 !important;
+  flex-wrap: wrap !important;
+}
+
+.BERANDA .footer,
+.FILTER-UNIV .footer,
+.TENTANG .footer,
+.PERPUSTAKAAN-UM .footer {
+  max-width: 100% !important;
+  box-sizing: border-box;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 992px) {
+  .BERANDA .frame-23.beranda-filter-bar,
+  .FILTER-UNIV .frame-12.dir-filter-bar,
+  .FILTER-UNIV .frame-12.beranda-filter-bar {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .BERANDA .frame-23.beranda-filter-bar,
+  .FILTER-UNIV .frame-12.dir-filter-bar,
+  .FILTER-UNIV .frame-12.beranda-filter-bar {
+    grid-template-columns: 1fr !important;
+  }
+
+  .social-icon-link {
+    width: 32px;
+    height: 32px;
+  }
+
+  header nav,
+  .header nav {
+    justify-content: center !important;
+    gap: 0.5rem 0.75rem !important;
+  }
+
+  header nav a.is-active,
+  header nav a[aria-current="page"],
+  .header nav a.is-active,
+  .header nav a[aria-current="page"] {
+    padding: 0.55rem 1rem !important;
+    font-size: 0.95rem !important;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .BERANDA .header,
+  .FILTER-UNIV .header,
+  .TENTANG .header,
+  .PERPUSTAKAAN-UM .header {
+    padding-left: clamp(0.75rem, 2vw, 1.5rem) !important;
+    padding-right: clamp(0.75rem, 2vw, 1.5rem) !important;
+  }
+
+  .BERANDA .logo-2,
+  .FILTER-UNIV .logo-2,
+  .TENTANG .logo-2,
+  .PERPUSTAKAAN-UM .logo-2 {
+    gap: 0.5rem 0.75rem !important;
+  }
+}
+
+/* Card direktori perpustakaan */
+.dp-card {
+  display: flex !important;
+  flex-direction: column !important;
+}
+
+.dp-card .frame-24 {
+  display: flex !important;
+  flex-direction: column !important;
+  flex: 1 !important;
+  padding: 16px !important;
+}
+
+.dp-card .frame-26 {
+  display: flex !important;
+  flex-direction: column !important;
+  flex: 1 !important;
+}
+
+.dp-card .text-wrapper-11 {
+  flex-grow: 1 !important;
+}
+
+.dp-card .text-wrapper-12 {
+  display: block !important;
+  margin-top: 12px !important;
+  align-self: flex-end !important;
+  padding-bottom: 8px !important;
+}
+/* Fix jarak judul, lokasi, alamat di card direktori */
+.dp-card .frame-25 {
+  margin-bottom: 10px !important;
+}
+
+.dp-card .div-2 {
+  margin: 0 !important;
+  line-height: 1.18 !important;
+}
+
+.dp-card .dp-card-location {
+  margin: 8px 0 18px !important;
+  line-height: 1.35 !important;
+}
+
+.dp-card .text-wrapper-11 {
+  margin-top: 0 !important;
+  line-height: 1.35 !important;
+}
+
+/* ——— Accessibility Tools: layout tetap responsif ——— */
+body[class*='snn-'] .BERANDA,
+body[class*='snn-'] .FILTER-UNIV,
+body[class*='snn-'] .TENTANG,
+body[class*='snn-'] .PERPUSTAKAAN-UM,
+html[class*='snn-'] body .BERANDA,
+html[class*='snn-'] body .FILTER-UNIV,
+html[class*='snn-'] body .TENTANG,
+html[class*='snn-'] body .PERPUSTAKAAN-UM {
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  overflow-x: clip !important;
+}
+
+body[class*='snn-'] .BERANDA .group-wrapper,
+body[class*='snn-'] .BERANDA .group,
+body[class*='snn-'] .BERANDA .tugu-malang-wrapper,
+body[class*='snn-'] .FILTER-UNIV .frame,
+body[class*='snn-'] .FILTER-UNIV .group,
+body[class*='snn-'] .TENTANG .kategori,
+body[class*='snn-'] .TENTANG main.kategori,
+body[class*='snn-'] .dp-detail .kategori {
+  width: 100% !important;
+  max-width: 100% !important;
+  position: relative !important;
+  left: auto !important;
+  right: auto !important;
+  top: auto !important;
+  height: auto !important;
+  min-height: 0 !important;
+}
+
+body[class*='snn-'] .header,
+body[class*='snn-'] .dp-public-header {
+  flex-wrap: wrap !important;
+  height: auto !important;
+  min-height: 99px !important;
+  width: 100% !important;
+  max-width: 100% !important;
+}
+
+body[class*='snn-'] .dp-public-header__logos,
+body[class*='snn-'] .logo-2 {
+  flex: 0 1 auto !important;
+  max-width: 100% !important;
+  margin-right: auto !important;
+}
+
+body[class*='snn-'] .dp-public-header__nav,
+body[class*='snn-'] header nav {
+  flex-wrap: wrap !important;
+  justify-content: flex-end !important;
+  max-width: 100% !important;
+}
+
+body[class*='snn-bigger-text'] .beranda-filter-bar,
+body[class*='snn-bigger-text'] .dir-filter-bar,
+body[class*='snn-text-spacing'] .beranda-filter-bar,
+body[class*='snn-text-spacing'] .dir-filter-bar {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr)) !important;
+}
+
+body[class*='snn-bigger-text'] #beranda-jenis-cards,
+body[class*='snn-bigger-text'] .frame-22,
+body[class*='snn-bigger-text'] .frame-4 {
+  display: grid !important;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)) !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  height: auto !important;
+  gap: 1rem !important;
+}
+
+body[class*='snn-'] .dp-public-footer,
+body[class*='snn-'] .dp-public-footer__grid {
+  width: 100% !important;
+  max-width: 100% !important;
+  flex-wrap: wrap !important;
+}
+
+body.snn-line-height-2em .dp-detail .dp-detail-list li,
+body.snn-line-height-3em .dp-detail .dp-detail-list li,
+body.snn-line-height-4em .dp-detail .dp-detail-list li,
+body.snn-line-height-2em .dp-detail #dp-layanan .span,
+body.snn-line-height-3em .dp-detail #dp-layanan .span,
+body.snn-line-height-4em .dp-detail #dp-layanan .span,
+body.snn-line-height-2em .dp-detail #dp-jenis-koleksi .span,
+body.snn-line-height-3em .dp-detail #dp-jenis-koleksi .span,
+body.snn-line-height-4em .dp-detail #dp-jenis-koleksi .span,
+body.snn-line-height-2em .dp-detail #dp-fasilitas .span,
+body.snn-line-height-3em .dp-detail #dp-fasilitas .span,
+body.snn-line-height-4em .dp-detail #dp-fasilitas .span,
+body.snn-line-height-2em .dp-detail #dp-jam-buka .span,
+body.snn-line-height-3em .dp-detail #dp-jam-buka .span,
+body.snn-line-height-4em .dp-detail #dp-jam-buka .span {
+  line-height: 1.4 !important;
+}
+
+body[class*='snn-'] .dp-detail .frame-5,
+body[class*='snn-'] .dp-detail.PERPUSTAKAAN-UM .frame-5 {
+  flex-wrap: wrap !important;
+  height: auto !important;
+}
+
+body[class*='snn-'] .dp-detail .frame-6,
+body[class*='snn-'] .dp-detail .group,
+body[class*='snn-'] .dp-detail.PERPUSTAKAAN-UM .frame-6,
+body[class*='snn-'] .dp-detail.PERPUSTAKAAN-UM .group {
+  flex: 1 1 100% !important;
+  width: 100% !important;
+  min-width: 100% !important;
+  max-width: 100% !important;
+}

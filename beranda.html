@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <script src="assets/js/public-base.js"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Direktori Perpustakaan se-Kota Malang" />
+    <title>Direktori Perpustakaan se-Kota Malang</title>
+    <link rel="stylesheet" href="globalsnew.css" />
+    <link rel="stylesheet" href="stylenew.css" />
+    <link rel="stylesheet" href="assets/css/direktori-responsive-overrides.css" />
+  </head>
+  <body>
+    <div class="BERANDA">
+      <div class="rectangle"></div>
+      <div data-dp-header-mount></div>
+      <!-- Hero Banner Section -->
+      <section class="group-wrapper" aria-label="Banner selamat datang">
+        <div class="group">
+          <div class="tugu-malang-wrapper">
+            <img class="tugu-malang" src="https://c.animaapp.com/RgEo3g8Q/img/tugu-malang-2188140920-880525526-1.png" alt="Tugu Malang" />
+          </div>
+          <div class="text">
+            <p class="text-wrapper-4">Selamat Datang di Direktori Perpustakaan se-Kota Malang (Direkpusma)</p>
+          </div>
+        </div>
+      </section>
+      <!-- Filter Section -->
+      <section class="frame-10 dp-filter-strip" aria-label="Filter pencarian perpustakaan">
+        <div class="frame-23 beranda-filter-bar">
+          <label class="sr-only" for="beranda-jenis">Filter jenis perpustakaan</label>
+          <select id="beranda-jenis" class="beranda-db-select" aria-label="Filter jenis perpustakaan">
+            <option value="">Semua Jenis</option>
+          </select>
+          <label class="sr-only" for="beranda-kecamatan">Filter lokasi kecamatan</label>
+          <select id="beranda-kecamatan" class="beranda-db-select" aria-label="Filter lokasi kecamatan">
+            <option value="">Semua Kecamatan</option>
+          </select>
+          <label class="sr-only" for="beranda-kelurahan">Filter lokasi kelurahan</label>
+          <select id="beranda-kelurahan" class="beranda-db-select" aria-label="Filter lokasi kelurahan">
+            <option value="">Semua Kelurahan</option>
+          </select>
+          <div class="beranda-search-row" role="search">
+            <label class="sr-only" for="beranda-search">Cari perpustakaan</label>
+            <input type="search" id="beranda-search" class="beranda-db-search" placeholder="Cari nama atau alamat…" autocomplete="off" />
+          </div>
+        </div>
+      </section>
+      <!-- Library Categories Section -->
+      <section id="beranda-kategori-section" class="kategori" aria-label="Kategori perpustakaan">
+        <h2 id="beranda-jenis-count" class="text-wrapper-5">Memuat kategori…</h2>
+        <div id="beranda-jenis-cards" class="frame-4"></div>
+      </section>
+      <div data-dp-footer-mount></div>
+    </div>
+    <script src="assets/js/direktori-public.js" defer></script>
+    <script defer>
+      document.addEventListener('DOMContentLoaded', function () {
+        if (window.DirektoriPublic) window.DirektoriPublic.initBeranda();
+      });
+    </script>
+    <script src="package/widget.js"></script>
+  </body>
+</html>

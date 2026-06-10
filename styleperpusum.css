@@ -1,0 +1,2824 @@
+.PERPUSTAKAAN-UM {
+  background-color: #ffffff;
+  overflow: hidden;
+  width: 100%;
+  min-width: 1440px;
+  min-height: 2659px;
+  position: relative;
+}
+
+.PERPUSTAKAAN-UM .rectangle {
+  position: absolute;
+  top: -4px;
+  left: 0;
+  width: 1440px;
+  height: 2661px;
+  background-color: #ffffff;
+}
+
+.PERPUSTAKAAN-UM .kategori {
+  display: flex;
+  flex-direction: column;
+  width: 1440px;
+  height: 2218px;
+  align-items: flex-start;
+  gap: 30px;
+  padding: 25px 100px;
+  position: absolute;
+  top: 99px;
+  left: 0;
+  background-color: #f7fafd;
+}
+
+.PERPUSTAKAAN-UM .frame {
+  display: flex;
+  width: 961.67px;
+  align-items: center;
+  gap: 5px;
+  position: relative;
+  flex: 0 0 auto;
+  transform: rotate(-0.11deg);
+}
+
+.PERPUSTAKAAN-UM .mdi-home {
+  position: relative;
+  width: 24.05px;
+  height: 24.05px;
+  margin-top: -0.02px;
+  margin-bottom: -0.02px;
+  margin-left: -0.02px;
+  transform: rotate(0.11deg);
+  aspect-ratio: 1;
+}
+
+.PERPUSTAKAAN-UM .mdi-navigate-next {
+  position: relative;
+  width: 23.05px;
+  height: 23.05px;
+  transform: rotate(0.11deg);
+  aspect-ratio: 1;
+}
+
+.PERPUSTAKAAN-UM .text-wrapper {
+  position: relative;
+  width: 285.64px;
+  margin-top: -0.5px;
+  font-family: "Roboto-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #002b6ab2;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.PERPUSTAKAAN-UM .div {
+  position: relative;
+  width: 367.47px;
+  margin-top: -0.5px;
+  font-family: "Roboto-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #002b6a;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.PERPUSTAKAAN-UM .frame-2 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+}
+
+.PERPUSTAKAAN-UM .div-wrapper {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+}
+
+.PERPUSTAKAAN-UM .text-wrapper-2 {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 507px;
+  height: 49px;
+  margin-top: -1px;
+  font-family: "Roboto-Bold", Helvetica;
+  font-weight: 700;
+  color: #002b6a;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: 28.2px;
+}
+
+.PERPUSTAKAAN-UM .IMG {
+  position: relative;
+  width: 662px;
+  height: 367px;
+  aspect-ratio: 1.8;
+}
+
+.PERPUSTAKAAN-UM .frame-3 {
+  display: flex;
+  flex-direction: column;
+  height: 1583px;
+  align-items: flex-start;
+  gap: 25px;
+  padding: 25px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  background-color: #ffffff;
+  border-radius: 5px;
+  border: 1px solid;
+  border-color: #b7b7b7;
+  box-shadow: 0px 4px 4px #00000040;
+}
+
+.PERPUSTAKAAN-UM .frame-4 {
+  display: flex;
+  width: 981px;
+  align-items: flex-start;
+  gap: 20px;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.PERPUSTAKAAN-UM .lambang-UM {
+  position: relative;
+  width: 55px;
+  height: 49px;
+  aspect-ratio: 1.13;
+}
+
+.PERPUSTAKAAN-UM .frame-5 {
+  display: flex;
+  height: 1445px;
+  align-items: flex-start;
+  gap: 25px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+}
+
+.PERPUSTAKAAN-UM .frame-6 {
+  display: flex;
+  flex-direction: column;
+  width: 732px;
+  height: 1445px;
+  align-items: flex-start;
+  position: relative;
+}
+
+.PERPUSTAKAAN-UM .frame-7 {
+  display: flex;
+  height: 74px;
+  align-items: flex-start;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+}
+
+.PERPUSTAKAAN-UM .frame-8 {
+  display: flex;
+  width: 229px;
+  height: 74px;
+  align-items: flex-start;
+  gap: 15px;
+  padding: 14px 20px;
+  position: relative;
+  background-color: #f8f8f8;
+  border-radius: 5px 0px 0px 0px;
+  overflow: hidden;
+  border: 1px solid;
+  border-color: #dddddd;
+}
+
+.PERPUSTAKAAN-UM .text-wrapper-3 {
+  position: relative;
+  width: 189px;
+  margin-top: -1px;
+  font-family: "Roboto-Bold", Helvetica;
+  font-weight: 700;
+  color: #555555;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.PERPUSTAKAAN-UM .flexcontainer-wrapper {
+  display: flex;
+  width: 503px;
+  height: 74px;
+  align-items: center;
+  gap: 119px;
+  padding: 10px 20px;
+  position: relative;
+  background-color: #f8f8f8;
+  border-radius: 0px 5px 0px 0px;
+  overflow: hidden;
+  border: 1px solid;
+  border-color: #dddddd;
+}
+
+.PERPUSTAKAAN-UM .flexcontainer {
+  width: 446px;
+  height: 46px;
+  gap: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.PERPUSTAKAAN-UM .text {
+  position: relative;
+  align-self: stretch;
+  font-family: "Roboto-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #555555;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.PERPUSTAKAAN-UM .span {
+  font-family: "Roboto-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #555555;
+  font-size: 16px;
+  letter-spacing: 0;
+}
+
+.PERPUSTAKAAN-UM .frame-9 {
+  display: flex;
+  height: 52px;
+  align-items: flex-start;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+}
+
+.PERPUSTAKAAN-UM .frame-10 {
+  display: flex;
+  width: 229px;
+  height: 52px;
+  align-items: center;
+  gap: 15px;
+  padding: 10px 20px;
+  position: relative;
+  background-color: #ffffff;
+  overflow: hidden;
+  border: 1px solid;
+  border-color: #dddddd;
+}
+
+.PERPUSTAKAAN-UM .text-wrapper-4 {
+  position: relative;
+  width: 219px;
+  margin-right: -20px;
+  font-family: "Roboto-Bold", Helvetica;
+  font-weight: 700;
+  color: #555555;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.PERPUSTAKAAN-UM .frame-11 {
+  display: flex;
+  width: 503px;
+  height: 52px;
+  align-items: center;
+  gap: 119px;
+  padding: 10px 10px 10px 20px;
+  position: relative;
+  background-color: #ffffff;
+  border: 1px solid;
+  border-color: #dddddd;
+}
+
+.PERPUSTAKAAN-UM .text-wrapper-5 {
+  position: relative;
+  width: 152px;
+  font-family: "Roboto-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #555555;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.PERPUSTAKAAN-UM .frame-12 {
+  display: flex;
+  width: 229px;
+  height: 52px;
+  align-items: center;
+  gap: 15px;
+  padding: 10px 20px;
+  position: relative;
+  background-color: #f8f8f8;
+  overflow: hidden;
+  border: 1px solid;
+  border-color: #dddddd;
+}
+
+.PERPUSTAKAAN-UM .frame-13 {
+  display: flex;
+  width: 503px;
+  height: 52px;
+  align-items: center;
+  gap: 119px;
+  padding: 10px 10px 10px 20px;
+  position: relative;
+  background-color: #f8f8f8;
+  border: 1px solid;
+  border-color: #dddddd;
+}
+
+.PERPUSTAKAAN-UM .text-wrapper-6 {
+  position: relative;
+  width: 164px;
+  font-family: "Roboto-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #555555;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+  text-decoration: underline;
+}
+
+.PERPUSTAKAAN-UM .text-wrapper-7 {
+  position: relative;
+  width: 172px;
+  font-family: "Roboto-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #555555;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+  text-decoration: underline;
+}
+
+.PERPUSTAKAAN-UM .frame-14 {
+  display: flex;
+  align-items: center;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+}
+
+.PERPUSTAKAAN-UM .p {
+  position: relative;
+  width: 293px;
+  font-family: "Roboto-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #555555;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.PERPUSTAKAAN-UM .text-wrapper-8 {
+  position: relative;
+  width: 235px;
+  font-family: "Roboto-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #555555;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.PERPUSTAKAAN-UM .frame-15 {
+  display: flex;
+  height: 272px;
+  align-items: center;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+}
+
+.PERPUSTAKAAN-UM .frame-16 {
+  display: flex;
+  width: 229px;
+  height: 272px;
+  align-items: flex-start;
+  gap: 15px;
+  padding: 19px 20px;
+  position: relative;
+  background-color: #f8f8f8;
+  border: 1px solid;
+  border-color: #dddddd;
+}
+
+.PERPUSTAKAAN-UM .text-wrapper-9 {
+  width: 180px;
+  margin-top: -1px;
+  position: relative;
+  font-family: "Roboto-Bold", Helvetica;
+  font-weight: 700;
+  color: #555555;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.PERPUSTAKAAN-UM .frame-17 {
+  display: flex;
+  width: 503px;
+  height: 272px;
+  align-items: center;
+  gap: 119px;
+  padding: 10px 10px 10px 20px;
+  position: relative;
+  background-color: #f8f8f8;
+  border: 1px solid;
+  border-color: #dddddd;
+}
+
+.PERPUSTAKAAN-UM .flexcontainer-2 {
+  width: 163px;
+  height: 235px;
+  gap: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.PERPUSTAKAAN-UM .text-wrapper-10 {
+  position: relative;
+  width: 34px;
+  font-family: "Roboto-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #555555;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.PERPUSTAKAAN-UM .text-wrapper-11 {
+  position: relative;
+  width: 81px;
+  font-family: "Roboto-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #555555;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.PERPUSTAKAAN-UM .frame-18 {
+  display: flex;
+  height: 294px;
+  align-items: center;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+}
+
+.PERPUSTAKAAN-UM .frame-19 {
+  display: flex;
+  width: 229px;
+  height: 294px;
+  align-items: flex-start;
+  gap: 15px;
+  padding: 16px 20px;
+  position: relative;
+  background-color: #ffffff;
+  overflow: hidden;
+  border: 1px solid;
+  border-color: #dddddd;
+}
+
+.PERPUSTAKAAN-UM .text-wrapper-12 {
+  position: relative;
+  width: 219px;
+  margin-top: -1px;
+  margin-right: -20px;
+  font-family: "Roboto-Bold", Helvetica;
+  font-weight: 700;
+  color: #555555;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.PERPUSTAKAAN-UM .frame-20 {
+  display: flex;
+  width: 503px;
+  height: 291px;
+  align-items: flex-start;
+  gap: 119px;
+  padding: 14px 10px 14px 20px;
+  position: relative;
+  background-color: #ffffff;
+  border: 1px solid;
+  border-color: #dddddd;
+}
+
+.PERPUSTAKAAN-UM .flexcontainer-3 {
+  width: 483px;
+  height: 262px;
+  gap: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.PERPUSTAKAAN-UM .frame-21 {
+  display: flex;
+  height: 97px;
+  align-items: center;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+}
+
+.PERPUSTAKAAN-UM .frame-22 {
+  display: flex;
+  width: 229px;
+  height: 97px;
+  align-items: flex-start;
+  gap: 15px;
+  padding: 10px 20px;
+  position: relative;
+  background-color: #f8f8f8;
+  overflow: hidden;
+  border: 1px solid;
+  border-color: #dddddd;
+}
+
+.PERPUSTAKAAN-UM .frame-23 {
+  display: flex;
+  width: 503px;
+  height: 97px;
+  align-items: center;
+  gap: 119px;
+  padding: 10px 10px 10px 20px;
+  position: relative;
+  background-color: #f8f8f8;
+  border: 1px solid;
+  border-color: #dddddd;
+}
+
+.PERPUSTAKAAN-UM .flexcontainer-4 {
+  width: 483px;
+  height: 67px;
+  gap: 5px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.PERPUSTAKAAN-UM .frame-24 {
+  display: inline-flex;
+  height: 188px;
+  align-items: center;
+  position: relative;
+}
+
+.PERPUSTAKAAN-UM .frame-25 {
+  display: flex;
+  width: 229px;
+  height: 188px;
+  align-items: center;
+  gap: 15px;
+  padding: 10px 20px;
+  position: relative;
+  background-color: #ffffff;
+  overflow: hidden;
+  border: 1px solid;
+  border-color: #dddddd;
+}
+
+.PERPUSTAKAAN-UM .frame-26 {
+  display: flex;
+  width: 503px;
+  height: 188px;
+  align-items: center;
+  gap: 119px;
+  padding: 10px 10px 10px 20px;
+  position: relative;
+  background-color: #ffffff;
+  border: 1px solid;
+  border-color: #dddddd;
+}
+
+.PERPUSTAKAAN-UM .flexcontainer-5 {
+  width: 372px;
+  height: 154px;
+  gap: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.PERPUSTAKAAN-UM .text-wrapper-13 {
+  position: relative;
+  width: 196px;
+  font-family: "Roboto-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #555555;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+  text-decoration: underline;
+}
+
+.PERPUSTAKAAN-UM .text-wrapper-14 {
+  position: relative;
+  width: 98px;
+  font-family: "Roboto-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #555555;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.PERPUSTAKAAN-UM .frame-27 {
+  display: flex;
+  align-items: center;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+  border-radius: 0px 0px 5px 5px;
+}
+
+.PERPUSTAKAAN-UM .frame-28 {
+  display: flex;
+  width: 229px;
+  height: 52px;
+  align-items: center;
+  gap: 15px;
+  padding: 10px 20px;
+  position: relative;
+  background-color: #f8f8f8;
+  border-radius: 0px 0px 0px 5px;
+  overflow: hidden;
+  border: 1px solid;
+  border-color: #dddddd;
+}
+
+.PERPUSTAKAAN-UM .frame-29 {
+  display: flex;
+  width: 503px;
+  height: 52px;
+  align-items: center;
+  gap: 119px;
+  padding: 10px 10px 10px 20px;
+  position: relative;
+  background-color: #f8f8f8;
+  border-radius: 0px 0px 5px 0px;
+  overflow: hidden;
+  border: 1px solid;
+  border-color: #dddddd;
+}
+
+.PERPUSTAKAAN-UM .text-wrapper-15 {
+  position: relative;
+  width: 32px;
+  font-family: "Roboto-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #555555;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.PERPUSTAKAAN-UM .group {
+  position: relative;
+  width: 433px;
+  height: 248.74px;
+}
+
+.PERPUSTAKAAN-UM .maps-full-map-wrapper {
+  position: absolute;
+  top: 0;
+  left: 1px;
+  width: 433px;
+  height: 249px;
+  display: flex;
+}
+
+.PERPUSTAKAAN-UM .maps-full-map {
+  width: 433px;
+  height: 248.74px;
+  position: relative;
+  background-color: #ffffff;
+  overflow: hidden;
+}
+
+.PERPUSTAKAAN-UM .map-maker-malang {
+  position: absolute;
+  top: -21px;
+  left: -29px;
+  width: 484px;
+  height: 456px;
+  aspect-ratio: 1.06;
+  object-fit: cover;
+}
+
+.PERPUSTAKAAN-UM .controls-google-maps {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 287px;
+  height: 15px;
+}
+
+.PERPUSTAKAAN-UM .rectangle-2 {
+  position: absolute;
+  width: 42.16%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  background-color: #f4f4f4cc;
+}
+
+.PERPUSTAKAAN-UM .map-data-google {
+  position: absolute;
+  width: 38.68%;
+  height: 80%;
+  top: 20%;
+  left: 0;
+  font-family: "Roboto-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000cc;
+  font-size: 10px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.PERPUSTAKAAN-UM .rectangle-3 {
+  position: absolute;
+  width: 24.39%;
+  height: 100%;
+  top: 0;
+  left: 42.51%;
+  background-color: #f4f4f4cc;
+}
+
+.PERPUSTAKAAN-UM .text-wrapper-16 {
+  position: absolute;
+  width: 20.91%;
+  height: 80%;
+  top: 20%;
+  left: 44.25%;
+  font-family: "Roboto-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000cc;
+  font-size: 10px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.PERPUSTAKAAN-UM .rectangle-4 {
+  position: absolute;
+  width: 32.75%;
+  height: 100%;
+  top: 0;
+  left: 67.25%;
+  background-color: #f4f4f4cc;
+}
+
+.PERPUSTAKAAN-UM .text-wrapper-17 {
+  position: absolute;
+  width: 29.27%;
+  height: 80%;
+  top: 20%;
+  left: 68.99%;
+  font-family: "Roboto-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000cc;
+  font-size: 10px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.PERPUSTAKAAN-UM .controls-google-logo {
+  position: absolute;
+  left: 5px;
+  bottom: 0;
+  width: 66px;
+  height: 26px;
+  display: flex;
+}
+
+.PERPUSTAKAAN-UM .google-logo {
+  margin-top: 3.3px;
+  width: 61.6px;
+  height: 19.67px;
+  margin-left: 2px;
+  display: flex;
+  box-shadow: 0px 0px 3px #ffffff;
+}
+
+.PERPUSTAKAAN-UM .vector {
+  width: 14.93px;
+  height: 15.27px;
+}
+
+.PERPUSTAKAAN-UM .img {
+  margin-top: 5.4px;
+  width: 9.9px;
+  height: 9.83px;
+  margin-left: 0.8px;
+}
+
+.PERPUSTAKAAN-UM .vector-2 {
+  margin-top: 5.4px;
+  width: 9.9px;
+  height: 9.83px;
+  margin-left: 1.1px;
+}
+
+.PERPUSTAKAAN-UM .vector-3 {
+  margin-top: 5.4px;
+  width: 9.46px;
+  height: 14.24px;
+  margin-left: 0.8px;
+}
+
+.PERPUSTAKAAN-UM .vector-4 {
+  margin-top: 0.6px;
+  width: 2.11px;
+  height: 14.41px;
+  margin-left: 1.9px;
+}
+
+.PERPUSTAKAAN-UM .vector-5 {
+  margin-top: 5.4px;
+  width: 9.1px;
+  height: 9.83px;
+  margin-left: 1.5px;
+}
+
+.PERPUSTAKAAN-UM .controls {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 28px;
+  height: 89px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+.PERPUSTAKAAN-UM .controls-zoom {
+  width: 28px;
+  height: 53px;
+  position: relative;
+  background-color: var(--white);
+  border-radius: 2px;
+  box-shadow: 0px 1px 3px #00000033;
+}
+
+.PERPUSTAKAAN-UM .union {
+  position: absolute;
+  width: 67.86%;
+  height: 84.91%;
+  top: 15.09%;
+  left: 32.14%;
+}
+
+.PERPUSTAKAAN-UM .union-2 {
+  position: absolute;
+  width: 67.86%;
+  height: 26.42%;
+  top: 73.58%;
+  left: 32.14%;
+}
+
+.PERPUSTAKAAN-UM .rectangle-5 {
+  position: absolute;
+  width: 71.43%;
+  height: 0;
+  top: 49.06%;
+  left: 14.29%;
+  background-color: #e6e6e6;
+}
+
+.PERPUSTAKAAN-UM .controls-street-view {
+  width: 28px;
+  height: 28px;
+  display: flex;
+  background-color: var(--white);
+  border-radius: 2px;
+  box-shadow: 0px 1px 3px #00000033;
+}
+
+.PERPUSTAKAAN-UM .pegman-offscreen {
+  flex: 1;
+  width: 12px;
+  object-fit: cover;
+}
+
+.PERPUSTAKAAN-UM .controls-map-type {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  width: 94px;
+  height: 29px;
+  background-color: var(--white);
+  border-radius: 2px;
+  box-shadow: 0px 1px 3px #00000033;
+}
+
+.PERPUSTAKAAN-UM .text-wrapper-18 {
+  position: absolute;
+  width: 42.55%;
+  height: 44.83%;
+  top: 27.59%;
+  left: 48.94%;
+  font-family: "Roboto-Regular", Helvetica;
+  font-weight: 400;
+  color: #565656;
+  font-size: 11px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.PERPUSTAKAAN-UM .line {
+  position: absolute;
+  width: 59.57%;
+  height: 100%;
+  top: 0;
+  left: 40.43%;
+  object-fit: cover;
+}
+
+.PERPUSTAKAAN-UM .text-wrapper-19 {
+  position: absolute;
+  width: 23.4%;
+  height: 44.83%;
+  top: 27.59%;
+  left: 8.51%;
+  font-family: "Roboto-Medium", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 11px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.PERPUSTAKAAN-UM .markers-spotlight {
+  position: absolute;
+  top: 112px;
+  left: 214px;
+  width: 31px;
+  height: 47px;
+  overflow: hidden;
+}
+
+.PERPUSTAKAAN-UM .ellipse {
+  top: 48px;
+  left: 11px;
+  height: 7px;
+  background-color: #0000001f;
+  border-radius: 6.5px / 3.5px;
+  filter: blur(1px);
+  position: absolute;
+  width: 13px;
+}
+
+.PERPUSTAKAAN-UM .union-3 {
+  position: absolute;
+  top: 1px;
+  left: 1px;
+  width: 30px;
+  height: 45px;
+}
+
+.PERPUSTAKAAN-UM .ellipse-2 {
+  top: 9px;
+  left: 9px;
+  height: 13px;
+  background-color: #00000066;
+  border-radius: 6.5px;
+  position: absolute;
+  width: 13px;
+}
+
+.PERPUSTAKAAN-UM .frame-30 {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 10px;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.PERPUSTAKAAN-UM .mdi-reload {
+  position: relative;
+  width: 24px;
+  height: 24px;
+  aspect-ratio: 1;
+}
+
+.PERPUSTAKAAN-UM .text-wrapper-20 {
+  position: relative;
+  width: 409px;
+  margin-top: -1px;
+  font-family: "Roboto-ExtraBold", Helvetica;
+  font-weight: 800;
+  color: #555555;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.PERPUSTAKAAN-UM .footer {
+  display: flex;
+  width: 1440px;
+  height: 268px;
+  align-items: center;
+  gap: 120px;
+  padding: 0px 100px;
+  position: absolute;
+  top: 2317px;
+  left: 1px;
+  background-color: #ffffff;
+}
+
+.PERPUSTAKAAN-UM .frame-31 {
+  display: flex;
+  flex-direction: column;
+  width: 315px;
+  height: 203px;
+  align-items: flex-start;
+  gap: 20px;
+  position: relative;
+}
+
+.PERPUSTAKAAN-UM .logo {
+  display: flex;
+  height: 70px;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+}
+
+.PERPUSTAKAAN-UM .seal-of-malang-city {
+  position: relative;
+  width: 46px;
+  height: 48px;
+  aspect-ratio: 0.96;
+  object-fit: cover;
+}
+
+.PERPUSTAKAAN-UM .LOGO-HUT-KOTA {
+  position: relative;
+  width: 50px;
+  height: 66px;
+  aspect-ratio: 0.76;
+  object-fit: cover;
+}
+
+.PERPUSTAKAAN-UM .lambang-UM-2 {
+  position: relative;
+  width: 53px;
+  height: 47px;
+  aspect-ratio: 1.13;
+}
+
+.PERPUSTAKAAN-UM .logo-tersier {
+  position: relative;
+  width: 50px;
+  height: 50px;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.PERPUSTAKAAN-UM .contemporary-library {
+  position: relative;
+  width: 46px;
+  height: 46px;
+  aspect-ratio: 1;
+}
+
+.PERPUSTAKAAN-UM .frame-32 {
+  display: flex;
+  flex-direction: column;
+  width: 315px;
+  height: 108px;
+  align-items: center;
+  gap: 15px;
+  position: relative;
+}
+
+.PERPUSTAKAAN-UM .text-wrapper-21 {
+  position: relative;
+  align-self: stretch;
+  height: 19px;
+  margin-top: -1px;
+  font-family: "Roboto-Bold", Helvetica;
+  font-weight: 700;
+  color: #002b6a;
+  font-size: 16px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 18.8px;
+  white-space: nowrap;
+}
+
+.PERPUSTAKAAN-UM .text-wrapper-22 {
+  position: relative;
+  width: 287px;
+  height: 26px;
+  font-family: "Roboto-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #002b6a;
+  font-size: 16px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 18.8px;
+}
+
+.PERPUSTAKAAN-UM .frame-33 {
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  height: 33px;
+}
+
+.PERPUSTAKAAN-UM .frame-34 {
+  position: relative;
+  width: 398px;
+  height: 128px;
+}
+
+.PERPUSTAKAAN-UM .text-wrapper-23 {
+  position: absolute;
+  top: 1px;
+  left: 0;
+  width: 351px;
+  font-family: "Roboto-ExtraBold", Helvetica;
+  font-weight: 800;
+  color: #002b6a;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 18.8px;
+  white-space: nowrap;
+}
+
+.PERPUSTAKAAN-UM .jl-besar-ijen-no {
+  position: absolute;
+  top: 36px;
+  left: 27px;
+  width: 371px;
+  font-family: "Roboto-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #002b6a;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 18.8px;
+}
+
+.PERPUSTAKAAN-UM .frame-35 {
+  position: relative;
+  width: 285px;
+  height: 136px;
+}
+
+.PERPUSTAKAAN-UM .text-wrapper-24 {
+  position: absolute;
+  top: 1px;
+  left: 0;
+  width: 224px;
+  font-family: "Roboto-ExtraBold", Helvetica;
+  font-weight: 800;
+  color: #002b6a;
+  font-size: 16px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 18.8px;
+  white-space: nowrap;
+}
+
+.PERPUSTAKAAN-UM .senin-sd-kamis {
+  position: absolute;
+  top: 36px;
+  left: 27px;
+  width: 310px;
+  font-family: "Roboto-Black", Helvetica;
+  font-weight: 900;
+  color: #002b6a;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 18.8px;
+}
+
+.PERPUSTAKAAN-UM .copyright {
+  display: flex;
+  width: 1440px;
+  height: 71px;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  top: 2586px;
+  left: 0;
+}
+
+.PERPUSTAKAAN-UM .frame-36 {
+  display: flex;
+  width: 1440px;
+  height: 74px;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 10px 20px;
+  position: relative;
+  margin-top: -1.5px;
+  margin-bottom: -1.5px;
+  background-color: #002b6a;
+}
+
+.PERPUSTAKAAN-UM .text-wrapper-25 {
+  position: relative;
+  width: 545px;
+  font-family: "Roboto-ExtraBold", Helvetica;
+  font-weight: 800;
+  color: #ffffff;
+  font-size: 20px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.PERPUSTAKAAN-UM .header {
+  display: flex;
+  width: 1440px;
+  height: 99px;
+  align-items: center;
+  gap: 487px;
+  padding: 25px 100px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background-color: #ffffff;
+  box-shadow: 0px 4px 4px #00000040;
+}
+
+.PERPUSTAKAAN-UM .logo-2 {
+  display: inline-flex;
+  height: 74px;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  position: relative;
+  flex: 0 0 auto;
+  margin-top: -12.5px;
+  margin-bottom: -12.5px;
+}
+
+.PERPUSTAKAAN-UM .frame-37 {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 35px;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.PERPUSTAKAAN-UM .text-wrapper-26 {
+  position: relative;
+  width: fit-content;
+  font-family: "Roboto-Bold", Helvetica;
+  font-weight: 700;
+  color: #002b6a;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.PERPUSTAKAAN-UM .frame-38 {
+  display: flex;
+  width: 222.1px;
+  height: 36.51px;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 11px 40px;
+  position: relative;
+  background-color: #002b6a;
+  border-radius: 20px;
+  transform: rotate(-0.11deg);
+}
+
+.PERPUSTAKAAN-UM .text-wrapper-27 {
+  position: relative;
+  width: 195.21px;
+  margin-top: -4.25px;
+  margin-bottom: -2.25px;
+  margin-left: -26.56px;
+  margin-right: -26.56px;
+  font-family: "Roboto-Black", Helvetica;
+  font-weight: 900;
+  color: #ffffff;
+  font-size: 18px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.PERPUSTAKAAN-UM .accessibility {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 10px;
+  position: fixed;
+  top: 672px;
+  left: 1338px;
+  overflow: hidden;
+}
+
+.PERPUSTAKAAN-UM .group-2 {
+  position: relative;
+  width: 62px;
+  height: 62px;
+  background-color: #0048ff;
+  border-radius: 31px;
+}
+
+.PERPUSTAKAAN-UM .ellipse-3 {
+  position: absolute;
+  top: 5px;
+  left: 5px;
+  width: 51px;
+  height: 51px;
+  border-radius: 25.53px;
+  border: 3px solid;
+  border-color: #ffffff;
+}
+
+.PERPUSTAKAAN-UM .accessibility-2 {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  width: 37px;
+  height: 37px;
+  aspect-ratio: 1;
+}
+/* =============================================
+   ORIGINAL style.css CONTENT INJECTED BELOW
+   ============================================= */
+
+.PERPUSTAKAAN-UM {
+  background-color: #ffffff;
+  overflow: hidden;
+  width: 100%;
+  min-width: 1440px;
+  min-height: 2659px;
+  position: relative;
+}
+
+.PERPUSTAKAAN-UM .rectangle {
+  position: absolute;
+  top: -4px;
+  left: 0;
+  width: 1440px;
+  height: 2661px;
+  background-color: #ffffff;
+}
+
+.PERPUSTAKAAN-UM .kategori {
+  display: flex;
+  flex-direction: column;
+  width: 1440px;
+  height: 2218px;
+  align-items: flex-start;
+  gap: 30px;
+  padding: 25px 100px;
+  position: absolute;
+  top: 99px;
+  left: 0;
+  background-color: #f7fafd;
+}
+
+.PERPUSTAKAAN-UM .frame {
+  display: flex;
+  width: 961.67px;
+  align-items: center;
+  gap: 5px;
+  position: relative;
+  flex: 0 0 auto;
+  transform: rotate(-0.11deg);
+}
+
+.PERPUSTAKAAN-UM .mdi-home {
+  position: relative;
+  width: 24.05px;
+  height: 24.05px;
+  margin-top: -0.02px;
+  margin-bottom: -0.02px;
+  margin-left: -0.02px;
+  transform: rotate(0.11deg);
+  aspect-ratio: 1;
+}
+
+.PERPUSTAKAAN-UM .mdi-navigate-next {
+  position: relative;
+  width: 23.05px;
+  height: 23.05px;
+  transform: rotate(0.11deg);
+  aspect-ratio: 1;
+}
+
+.PERPUSTAKAAN-UM .text-wrapper {
+  position: relative;
+  width: 285.64px;
+  margin-top: -0.5px;
+  font-family: "Roboto-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #002b6ab2;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.PERPUSTAKAAN-UM .div {
+  position: relative;
+  width: 367.47px;
+  margin-top: -0.5px;
+  font-family: "Roboto-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #002b6a;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.PERPUSTAKAAN-UM .frame-2 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+}
+
+.PERPUSTAKAAN-UM .div-wrapper {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+}
+
+.PERPUSTAKAAN-UM .text-wrapper-2 {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 507px;
+  height: 49px;
+  margin-top: -1px;
+  font-family: "Roboto-Bold", Helvetica;
+  font-weight: 700;
+  color: #002b6a;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: 28.2px;
+}
+
+.PERPUSTAKAAN-UM .IMG {
+  position: relative;
+  width: 662px;
+  height: 367px;
+  aspect-ratio: 1.8;
+}
+
+.PERPUSTAKAAN-UM .frame-3 {
+  display: flex;
+  flex-direction: column;
+  height: 1583px;
+  align-items: flex-start;
+  gap: 25px;
+  padding: 25px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  background-color: #ffffff;
+  border-radius: 5px;
+  border: 1px solid;
+  border-color: #b7b7b7;
+  box-shadow: 0px 4px 4px #00000040;
+}
+
+.PERPUSTAKAAN-UM .frame-4 {
+  display: flex;
+  width: 981px;
+  align-items: flex-start;
+  gap: 20px;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.PERPUSTAKAAN-UM .lambang-UM {
+  position: relative;
+  width: 55px;
+  height: 49px;
+  aspect-ratio: 1.13;
+}
+
+.PERPUSTAKAAN-UM .frame-5 {
+  display: flex;
+  height: 1445px;
+  align-items: flex-start;
+  gap: 25px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+}
+
+.PERPUSTAKAAN-UM .frame-6 {
+  display: flex;
+  flex-direction: column;
+  width: 732px;
+  height: 1445px;
+  align-items: flex-start;
+  position: relative;
+  /* Reset dl default styles */
+  margin: 0;
+  padding: 0;
+}
+
+.PERPUSTAKAAN-UM .frame-7 {
+  display: flex;
+  height: 74px;
+  align-items: flex-start;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+}
+
+.PERPUSTAKAAN-UM .frame-8 {
+  display: flex;
+  width: 229px;
+  height: 74px;
+  align-items: flex-start;
+  gap: 15px;
+  padding: 14px 20px;
+  position: relative;
+  background-color: #f8f8f8;
+  border-radius: 5px 0px 0px 0px;
+  overflow: hidden;
+  border: 1px solid;
+  border-color: #dddddd;
+  /* Reset dt default styles */
+  margin: 0;
+}
+
+.PERPUSTAKAAN-UM .text-wrapper-3 {
+  position: relative;
+  width: 189px;
+  margin-top: -1px;
+  font-family: "Roboto-Bold", Helvetica;
+  font-weight: 700;
+  color: #555555;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.PERPUSTAKAAN-UM .flexcontainer-wrapper {
+  display: flex;
+  width: 503px;
+  height: 74px;
+  align-items: center;
+  gap: 119px;
+  padding: 10px 20px;
+  position: relative;
+  background-color: #f8f8f8;
+  border-radius: 0px 5px 0px 0px;
+  overflow: hidden;
+  border: 1px solid;
+  border-color: #dddddd;
+  /* Reset dd default styles */
+  margin: 0;
+}
+
+.PERPUSTAKAAN-UM .flexcontainer {
+  width: 446px;
+  height: 46px;
+  gap: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.PERPUSTAKAAN-UM .text {
+  position: relative;
+  align-self: stretch;
+  font-family: "Roboto-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #555555;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+  /* Reset list item styles */
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.PERPUSTAKAAN-UM .span {
+  font-family: "Roboto-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #555555;
+  font-size: 16px;
+  letter-spacing: 0;
+}
+
+.PERPUSTAKAAN-UM .frame-9 {
+  display: flex;
+  height: 52px;
+  align-items: flex-start;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+}
+
+.PERPUSTAKAAN-UM .frame-10 {
+  display: flex;
+  width: 229px;
+  height: 52px;
+  align-items: center;
+  gap: 15px;
+  padding: 10px 20px;
+  position: relative;
+  background-color: #ffffff;
+  overflow: hidden;
+  border: 1px solid;
+  border-color: #dddddd;
+  /* Reset dt default styles */
+  margin: 0;
+}
+
+.PERPUSTAKAAN-UM .text-wrapper-4 {
+  position: relative;
+  width: 219px;
+  margin-right: -20px;
+  font-family: "Roboto-Bold", Helvetica;
+  font-weight: 700;
+  color: #555555;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.PERPUSTAKAAN-UM .frame-11 {
+  display: flex;
+  width: 503px;
+  height: 52px;
+  align-items: center;
+  gap: 119px;
+  padding: 10px 10px 10px 20px;
+  position: relative;
+  background-color: #ffffff;
+  border: 1px solid;
+  border-color: #dddddd;
+  /* Reset dd default styles */
+  margin: 0;
+}
+
+.PERPUSTAKAAN-UM .text-wrapper-5 {
+  position: relative;
+  width: 152px;
+  font-family: "Roboto-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #555555;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.PERPUSTAKAAN-UM .frame-12 {
+  display: flex;
+  width: 229px;
+  height: 52px;
+  align-items: center;
+  gap: 15px;
+  padding: 10px 20px;
+  position: relative;
+  background-color: #f8f8f8;
+  overflow: hidden;
+  border: 1px solid;
+  border-color: #dddddd;
+  /* Reset dt default styles */
+  margin: 0;
+}
+
+.PERPUSTAKAAN-UM .frame-13 {
+  display: flex;
+  width: 503px;
+  height: 52px;
+  align-items: center;
+  gap: 119px;
+  padding: 10px 10px 10px 20px;
+  position: relative;
+  background-color: #f8f8f8;
+  border: 1px solid;
+  border-color: #dddddd;
+  /* Reset dd default styles */
+  margin: 0;
+}
+
+.PERPUSTAKAAN-UM .text-wrapper-6 {
+  position: relative;
+  width: 164px;
+  font-family: "Roboto-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #555555;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+  text-decoration: underline;
+}
+
+.PERPUSTAKAAN-UM .text-wrapper-7 {
+  position: relative;
+  width: 172px;
+  font-family: "Roboto-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #555555;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+  text-decoration: underline;
+}
+
+.PERPUSTAKAAN-UM .frame-14 {
+  display: flex;
+  align-items: center;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+}
+
+.PERPUSTAKAAN-UM .p {
+  position: relative;
+  width: 293px;
+  font-family: "Roboto-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #555555;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+  margin: 0;
+}
+
+.PERPUSTAKAAN-UM .text-wrapper-8 {
+  position: relative;
+  width: 235px;
+  font-family: "Roboto-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #555555;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.PERPUSTAKAAN-UM .frame-15 {
+  display: flex;
+  height: 272px;
+  align-items: center;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+}
+
+.PERPUSTAKAAN-UM .frame-16 {
+  display: flex;
+  width: 229px;
+  height: 272px;
+  align-items: flex-start;
+  gap: 15px;
+  padding: 19px 20px;
+  position: relative;
+  background-color: #f8f8f8;
+  border: 1px solid;
+  border-color: #dddddd;
+  /* Reset dt default styles */
+  margin: 0;
+}
+
+.PERPUSTAKAAN-UM .text-wrapper-9 {
+  width: 180px;
+  margin-top: -1px;
+  position: relative;
+  font-family: "Roboto-Bold", Helvetica;
+  font-weight: 700;
+  color: #555555;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.PERPUSTAKAAN-UM .frame-17 {
+  display: flex;
+  width: 503px;
+  height: 272px;
+  align-items: center;
+  gap: 119px;
+  padding: 10px 10px 10px 20px;
+  position: relative;
+  background-color: #f8f8f8;
+  border: 1px solid;
+  border-color: #dddddd;
+  /* Reset dd default styles */
+  margin: 0;
+}
+
+.PERPUSTAKAAN-UM .flexcontainer-2 {
+  width: 163px;
+  height: 235px;
+  gap: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  /* Reset ul default styles */
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.PERPUSTAKAAN-UM .text-wrapper-10 {
+  position: relative;
+  width: 34px;
+  font-family: "Roboto-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #555555;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.PERPUSTAKAAN-UM .text-wrapper-11 {
+  position: relative;
+  width: 81px;
+  font-family: "Roboto-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #555555;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.PERPUSTAKAAN-UM .frame-18 {
+  display: flex;
+  height: 294px;
+  align-items: center;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+}
+
+.PERPUSTAKAAN-UM .frame-19 {
+  display: flex;
+  width: 229px;
+  height: 294px;
+  align-items: flex-start;
+  gap: 15px;
+  padding: 16px 20px;
+  position: relative;
+  background-color: #ffffff;
+  overflow: hidden;
+  border: 1px solid;
+  border-color: #dddddd;
+  /* Reset dt default styles */
+  margin: 0;
+}
+
+.PERPUSTAKAAN-UM .text-wrapper-12 {
+  position: relative;
+  width: 219px;
+  margin-top: -1px;
+  margin-right: -20px;
+  font-family: "Roboto-Bold", Helvetica;
+  font-weight: 700;
+  color: #555555;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.PERPUSTAKAAN-UM .frame-20 {
+  display: flex;
+  width: 503px;
+  height: 291px;
+  align-items: flex-start;
+  gap: 119px;
+  padding: 14px 10px 14px 20px;
+  position: relative;
+  background-color: #ffffff;
+  border: 1px solid;
+  border-color: #dddddd;
+  /* Reset dd default styles */
+  margin: 0;
+}
+
+.PERPUSTAKAAN-UM .flexcontainer-3 {
+  width: 483px;
+  height: 262px;
+  gap: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  /* Reset ul default styles */
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.PERPUSTAKAAN-UM .frame-21 {
+  display: flex;
+  height: 97px;
+  align-items: center;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+}
+
+.PERPUSTAKAAN-UM .frame-22 {
+  display: flex;
+  width: 229px;
+  height: 97px;
+  align-items: flex-start;
+  gap: 15px;
+  padding: 10px 20px;
+  position: relative;
+  background-color: #f8f8f8;
+  overflow: hidden;
+  border: 1px solid;
+  border-color: #dddddd;
+  /* Reset dt default styles */
+  margin: 0;
+}
+
+.PERPUSTAKAAN-UM .frame-23 {
+  display: flex;
+  width: 503px;
+  height: 97px;
+  align-items: center;
+  gap: 119px;
+  padding: 10px 10px 10px 20px;
+  position: relative;
+  background-color: #f8f8f8;
+  border: 1px solid;
+  border-color: #dddddd;
+  /* Reset dd default styles */
+  margin: 0;
+}
+
+.PERPUSTAKAAN-UM .flexcontainer-4 {
+  width: 483px;
+  height: 67px;
+  gap: 5px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.PERPUSTAKAAN-UM .frame-24 {
+  display: inline-flex;
+  height: 188px;
+  align-items: center;
+  position: relative;
+}
+
+.PERPUSTAKAAN-UM .frame-25 {
+  display: flex;
+  width: 229px;
+  height: 188px;
+  align-items: center;
+  gap: 15px;
+  padding: 10px 20px;
+  position: relative;
+  background-color: #ffffff;
+  overflow: hidden;
+  border: 1px solid;
+  border-color: #dddddd;
+  /* Reset dt default styles */
+  margin: 0;
+}
+
+.PERPUSTAKAAN-UM .frame-26 {
+  display: flex;
+  width: 503px;
+  height: 188px;
+  align-items: center;
+  gap: 119px;
+  padding: 10px 10px 10px 20px;
+  position: relative;
+  background-color: #ffffff;
+  border: 1px solid;
+  border-color: #dddddd;
+  /* Reset dd default styles */
+  margin: 0;
+}
+
+.PERPUSTAKAAN-UM .flexcontainer-5 {
+  width: 372px;
+  height: 154px;
+  gap: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  /* Reset ul default styles */
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.PERPUSTAKAAN-UM .text-wrapper-13 {
+  position: relative;
+  width: 196px;
+  font-family: "Roboto-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #555555;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+  text-decoration: underline;
+}
+
+.PERPUSTAKAAN-UM .text-wrapper-14 {
+  position: relative;
+  width: 98px;
+  font-family: "Roboto-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #555555;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.PERPUSTAKAAN-UM .frame-27 {
+  display: flex;
+  align-items: center;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+  border-radius: 0px 0px 5px 5px;
+}
+
+.PERPUSTAKAAN-UM .frame-28 {
+  display: flex;
+  width: 229px;
+  height: 52px;
+  align-items: center;
+  gap: 15px;
+  padding: 10px 20px;
+  position: relative;
+  background-color: #f8f8f8;
+  border-radius: 0px 0px 0px 5px;
+  overflow: hidden;
+  border: 1px solid;
+  border-color: #dddddd;
+  /* Reset dt default styles */
+  margin: 0;
+}
+
+.PERPUSTAKAAN-UM .frame-29 {
+  display: flex;
+  width: 503px;
+  height: 52px;
+  align-items: center;
+  gap: 119px;
+  padding: 10px 10px 10px 20px;
+  position: relative;
+  background-color: #f8f8f8;
+  border-radius: 0px 0px 5px 0px;
+  overflow: hidden;
+  border: 1px solid;
+  border-color: #dddddd;
+  /* Reset dd default styles */
+  margin: 0;
+}
+
+.PERPUSTAKAAN-UM .text-wrapper-15 {
+  position: relative;
+  width: 32px;
+  font-family: "Roboto-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #555555;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.PERPUSTAKAAN-UM .group {
+  position: relative;
+  width: 433px;
+  height: 248.74px;
+}
+
+.PERPUSTAKAAN-UM .maps-full-map-wrapper {
+  position: absolute;
+  top: 0;
+  left: 1px;
+  width: 433px;
+  height: 249px;
+  display: flex;
+}
+
+.PERPUSTAKAAN-UM .maps-full-map {
+  width: 433px;
+  height: 248.74px;
+  position: relative;
+  background-color: #ffffff;
+  overflow: hidden;
+}
+
+.PERPUSTAKAAN-UM .map-maker-malang {
+  position: absolute;
+  top: -21px;
+  left: -29px;
+  width: 484px;
+  height: 456px;
+  aspect-ratio: 1.06;
+  object-fit: cover;
+}
+
+.PERPUSTAKAAN-UM .controls-google-maps {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 287px;
+  height: 15px;
+}
+
+.PERPUSTAKAAN-UM .rectangle-2 {
+  position: absolute;
+  width: 42.16%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  background-color: #f4f4f4cc;
+}
+
+.PERPUSTAKAAN-UM .map-data-google {
+  position: absolute;
+  width: 38.68%;
+  height: 80%;
+  top: 20%;
+  left: 0;
+  font-family: "Roboto-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000cc;
+  font-size: 10px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.PERPUSTAKAAN-UM .rectangle-3 {
+  position: absolute;
+  width: 24.39%;
+  height: 100%;
+  top: 0;
+  left: 42.51%;
+  background-color: #f4f4f4cc;
+}
+
+.PERPUSTAKAAN-UM .text-wrapper-16 {
+  position: absolute;
+  width: 20.91%;
+  height: 80%;
+  top: 20%;
+  left: 44.25%;
+  font-family: "Roboto-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000cc;
+  font-size: 10px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.PERPUSTAKAAN-UM .rectangle-4 {
+  position: absolute;
+  width: 32.75%;
+  height: 100%;
+  top: 0;
+  left: 67.25%;
+  background-color: #f4f4f4cc;
+}
+
+.PERPUSTAKAAN-UM .text-wrapper-17 {
+  position: absolute;
+  width: 29.27%;
+  height: 80%;
+  top: 20%;
+  left: 68.99%;
+  font-family: "Roboto-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000cc;
+  font-size: 10px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.PERPUSTAKAAN-UM .controls-google-logo {
+  position: absolute;
+  left: 5px;
+  bottom: 0;
+  width: 66px;
+  height: 26px;
+  display: flex;
+}
+
+.PERPUSTAKAAN-UM .google-logo {
+  margin-top: 3.3px;
+  width: 61.6px;
+  height: 19.67px;
+  margin-left: 2px;
+  display: flex;
+  box-shadow: 0px 0px 3px #ffffff;
+}
+
+.PERPUSTAKAAN-UM .vector {
+  width: 14.93px;
+  height: 15.27px;
+}
+
+.PERPUSTAKAAN-UM .img {
+  margin-top: 5.4px;
+  width: 9.9px;
+  height: 9.83px;
+  margin-left: 0.8px;
+}
+
+.PERPUSTAKAAN-UM .vector-2 {
+  margin-top: 5.4px;
+  width: 9.9px;
+  height: 9.83px;
+  margin-left: 1.1px;
+}
+
+.PERPUSTAKAAN-UM .vector-3 {
+  margin-top: 5.4px;
+  width: 9.46px;
+  height: 14.24px;
+  margin-left: 0.8px;
+}
+
+.PERPUSTAKAAN-UM .vector-4 {
+  margin-top: 0.6px;
+  width: 2.11px;
+  height: 14.41px;
+  margin-left: 1.9px;
+}
+
+.PERPUSTAKAAN-UM .vector-5 {
+  margin-top: 5.4px;
+  width: 9.1px;
+  height: 9.83px;
+  margin-left: 1.5px;
+}
+
+.PERPUSTAKAAN-UM .controls {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 28px;
+  height: 89px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+.PERPUSTAKAAN-UM .controls-zoom {
+  width: 28px;
+  height: 53px;
+  position: relative;
+  background-color: var(--white);
+  border-radius: 2px;
+  box-shadow: 0px 1px 3px #00000033;
+}
+
+.PERPUSTAKAAN-UM .union {
+  position: absolute;
+  width: 67.86%;
+  height: 84.91%;
+  top: 15.09%;
+  left: 32.14%;
+}
+
+.PERPUSTAKAAN-UM .union-2 {
+  position: absolute;
+  width: 67.86%;
+  height: 26.42%;
+  top: 73.58%;
+  left: 32.14%;
+}
+
+.PERPUSTAKAAN-UM .rectangle-5 {
+  position: absolute;
+  width: 71.43%;
+  height: 0;
+  top: 49.06%;
+  left: 14.29%;
+  background-color: #e6e6e6;
+}
+
+.PERPUSTAKAAN-UM .controls-street-view {
+  width: 28px;
+  height: 28px;
+  display: flex;
+  background-color: var(--white);
+  border-radius: 2px;
+  box-shadow: 0px 1px 3px #00000033;
+}
+
+.PERPUSTAKAAN-UM .pegman-offscreen {
+  flex: 1;
+  width: 12px;
+  object-fit: cover;
+}
+
+.PERPUSTAKAAN-UM .controls-map-type {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  width: 94px;
+  height: 29px;
+  background-color: var(--white);
+  border-radius: 2px;
+  box-shadow: 0px 1px 3px #00000033;
+}
+
+.PERPUSTAKAAN-UM .text-wrapper-18 {
+  position: absolute;
+  width: 42.55%;
+  height: 44.83%;
+  top: 27.59%;
+  left: 48.94%;
+  font-family: "Roboto-Regular", Helvetica;
+  font-weight: 400;
+  color: #565656;
+  font-size: 11px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.PERPUSTAKAAN-UM .line {
+  position: absolute;
+  width: 59.57%;
+  height: 100%;
+  top: 0;
+  left: 40.43%;
+  object-fit: cover;
+}
+
+.PERPUSTAKAAN-UM .text-wrapper-19 {
+  position: absolute;
+  width: 23.4%;
+  height: 44.83%;
+  top: 27.59%;
+  left: 8.51%;
+  font-family: "Roboto-Medium", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 11px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.PERPUSTAKAAN-UM .markers-spotlight {
+  position: absolute;
+  top: 112px;
+  left: 214px;
+  width: 31px;
+  height: 47px;
+  overflow: hidden;
+}
+
+.PERPUSTAKAAN-UM .ellipse {
+  top: 48px;
+  left: 11px;
+  height: 7px;
+  background-color: #0000001f;
+  border-radius: 6.5px / 3.5px;
+  filter: blur(1px);
+  position: absolute;
+  width: 13px;
+}
+
+.PERPUSTAKAAN-UM .union-3 {
+  position: absolute;
+  top: 1px;
+  left: 1px;
+  width: 30px;
+  height: 45px;
+}
+
+.PERPUSTAKAAN-UM .ellipse-2 {
+  top: 9px;
+  left: 9px;
+  height: 13px;
+  background-color: #00000066;
+  border-radius: 6.5px;
+  position: absolute;
+  width: 13px;
+}
+
+.PERPUSTAKAAN-UM .frame-30 {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 10px;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.PERPUSTAKAAN-UM .mdi-reload {
+  position: relative;
+  width: 24px;
+  height: 24px;
+  aspect-ratio: 1;
+}
+
+.PERPUSTAKAAN-UM .text-wrapper-20 {
+  position: relative;
+  width: 409px;
+  margin-top: -1px;
+  font-family: "Roboto-ExtraBold", Helvetica;
+  font-weight: 800;
+  color: #555555;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.PERPUSTAKAAN-UM .footer {
+  display: flex;
+  width: 1440px;
+  height: 268px;
+  align-items: center;
+  gap: 120px;
+  padding: 0px 100px;
+  position: absolute;
+  top: 2317px;
+  left: 1px;
+  background-color: #ffffff;
+}
+
+.PERPUSTAKAAN-UM .frame-31 {
+  display: flex;
+  flex-direction: column;
+  width: 315px;
+  height: 203px;
+  align-items: flex-start;
+  gap: 20px;
+  position: relative;
+}
+
+.PERPUSTAKAAN-UM .logo {
+  display: flex;
+  height: 70px;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+}
+
+.PERPUSTAKAAN-UM .seal-of-malang-city {
+  position: relative;
+  width: 46px;
+  height: 48px;
+  aspect-ratio: 0.96;
+  object-fit: cover;
+}
+
+.PERPUSTAKAAN-UM .LOGO-HUT-KOTA {
+  position: relative;
+  width: 50px;
+  height: 66px;
+  aspect-ratio: 0.76;
+  object-fit: cover;
+}
+
+.PERPUSTAKAAN-UM .lambang-UM-2 {
+  position: relative;
+  width: 53px;
+  height: 47px;
+  aspect-ratio: 1.13;
+}
+
+.PERPUSTAKAAN-UM .logo-tersier {
+  position: relative;
+  width: 50px;
+  height: 50px;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.PERPUSTAKAAN-UM .contemporary-library {
+  position: relative;
+  width: 46px;
+  height: 46px;
+  aspect-ratio: 1;
+}
+
+.PERPUSTAKAAN-UM .frame-32 {
+  display: flex;
+  flex-direction: column;
+  width: 315px;
+  height: 108px;
+  align-items: center;
+  gap: 15px;
+  position: relative;
+}
+
+.PERPUSTAKAAN-UM .text-wrapper-21 {
+  position: relative;
+  align-self: stretch;
+  height: 19px;
+  margin-top: -1px;
+  font-family: "Roboto-Bold", Helvetica;
+  font-weight: 700;
+  color: #002b6a;
+  font-size: 16px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 18.8px;
+  white-space: nowrap;
+}
+
+.PERPUSTAKAAN-UM .text-wrapper-22 {
+  position: relative;
+  width: 287px;
+  height: 26px;
+  font-family: "Roboto-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #002b6a;
+  font-size: 16px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 18.8px;
+}
+
+.PERPUSTAKAAN-UM .frame-33 {
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  height: 33px;
+}
+
+.PERPUSTAKAAN-UM .frame-34 {
+  position: relative;
+  width: 398px;
+  height: 128px;
+  /* Reset address default styles */
+  font-style: normal;
+}
+
+.PERPUSTAKAAN-UM .text-wrapper-23 {
+  position: absolute;
+  top: 1px;
+  left: 0;
+  width: 351px;
+  font-family: "Roboto-ExtraBold", Helvetica;
+  font-weight: 800;
+  color: #002b6a;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 18.8px;
+  white-space: nowrap;
+}
+
+.PERPUSTAKAAN-UM .jl-besar-ijen-no {
+  position: absolute;
+  top: 36px;
+  left: 27px;
+  width: 371px;
+  font-family: "Roboto-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #002b6a;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 18.8px;
+}
+
+.PERPUSTAKAAN-UM .frame-35 {
+  position: relative;
+  width: 285px;
+  height: 136px;
+}
+
+.PERPUSTAKAAN-UM .text-wrapper-24 {
+  position: absolute;
+  top: 1px;
+  left: 0;
+  width: 224px;
+  font-family: "Roboto-ExtraBold", Helvetica;
+  font-weight: 800;
+  color: #002b6a;
+  font-size: 16px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 18.8px;
+  white-space: nowrap;
+}
+
+.PERPUSTAKAAN-UM .senin-sd-kamis {
+  position: absolute;
+  top: 36px;
+  left: 27px;
+  width: 310px;
+  font-family: "Roboto-Black", Helvetica;
+  font-weight: 900;
+  color: #002b6a;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 18.8px;
+}
+
+.PERPUSTAKAAN-UM .copyright {
+  display: flex;
+  width: 1440px;
+  height: 71px;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  top: 2586px;
+  left: 0;
+}
+
+.PERPUSTAKAAN-UM .frame-36 {
+  display: flex;
+  width: 1440px;
+  height: 74px;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 10px 20px;
+  position: relative;
+  margin-top: -1.5px;
+  margin-bottom: -1.5px;
+  background-color: #002b6a;
+}
+
+.PERPUSTAKAAN-UM .text-wrapper-25 {
+  position: relative;
+  width: 545px;
+  font-family: "Roboto-ExtraBold", Helvetica;
+  font-weight: 800;
+  color: #ffffff;
+  font-size: 20px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.PERPUSTAKAAN-UM .header {
+  display: flex;
+  width: 1440px;
+  height: 99px;
+  align-items: center;
+  gap: 487px;
+  padding: 25px 100px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background-color: #ffffff;
+  box-shadow: 0px 4px 4px #00000040;
+}
+
+.PERPUSTAKAAN-UM .logo-2 {
+  display: inline-flex;
+  height: 74px;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  position: relative;
+  flex: 0 0 auto;
+  margin-top: -12.5px;
+  margin-bottom: -12.5px;
+}
+
+.PERPUSTAKAAN-UM .frame-37 {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 35px;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.PERPUSTAKAAN-UM .text-wrapper-26 {
+  position: relative;
+  width: fit-content;
+  font-family: "Roboto-Bold", Helvetica;
+  font-weight: 700;
+  color: #002b6a;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+.PERPUSTAKAAN-UM .frame-38 {
+  display: flex;
+  width: 222.1px;
+  height: 36.51px;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 11px 40px;
+  position: relative;
+  background-color: #002b6a;
+  border-radius: 20px;
+  transform: rotate(-0.11deg);
+}
+
+.PERPUSTAKAAN-UM .text-wrapper-27 {
+  position: relative;
+  width: 195.21px;
+  margin-top: -4.25px;
+  margin-bottom: -2.25px;
+  margin-left: -26.56px;
+  margin-right: -26.56px;
+  font-family: "Roboto-Black", Helvetica;
+  font-weight: 900;
+  color: #ffffff;
+  font-size: 18px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+  text-decoration: none;
+}
+
+.PERPUSTAKAAN-UM .accessibility {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 10px;
+  position: fixed;
+  top: 672px;
+  left: 1338px;
+  overflow: hidden;
+}
+
+.PERPUSTAKAAN-UM .group-2 {
+  position: relative;
+  width: 62px;
+  height: 62px;
+  background-color: #0048ff;
+  border-radius: 31px;
+}
+
+.PERPUSTAKAAN-UM .ellipse-3 {
+  position: absolute;
+  top: 5px;
+  left: 5px;
+  width: 51px;
+  height: 51px;
+  border-radius: 25.53px;
+  border: 3px solid;
+  border-color: #ffffff;
+}
+
+.PERPUSTAKAAN-UM .accessibility-2 {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  width: 37px;
+  height: 37px;
+  aspect-ratio: 1;
+}

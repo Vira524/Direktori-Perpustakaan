@@ -1,0 +1,1042 @@
+.TENTANG {
+  background-color: #ffffff;
+  overflow: hidden;
+  width: 100%;
+  min-width: 1440px;
+  min-height: 1231px;
+  position: relative;
+}
+
+.TENTANG .rectangle {
+  position: absolute;
+  top: -4px;
+  left: 3px;
+  width: 1440px;
+  height: 1235px;
+  background-color: #ffffff;
+}
+
+.TENTANG .kategori {
+  display: flex;
+  flex-direction: column;
+  width: 1440px;
+  height: 790px;
+  align-items: flex-start;
+  gap: 60px;
+  padding: 55px 100px;
+  position: absolute;
+  top: 99px;
+  left: 0;
+  background-color: #f7fafd;
+}
+
+.TENTANG .frame {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 35px;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.TENTANG .text-wrapper {
+  width: fit-content;
+  margin-top: -1.00px;
+  font-family: "Roboto-Bold", Helvetica;
+  font-weight: 700;
+  color: #002b6a;
+  font-size: 24px;
+  white-space: nowrap;
+  position: relative;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.TENTANG .div {
+  display: flex;
+  width: 1240px;
+  height: 229px;
+  align-items: center;
+  gap: 60px;
+  position: relative;
+}
+
+.TENTANG .contemporary-library {
+  position: relative;
+  width: 219px;
+  height: 219px;
+  aspect-ratio: 1;
+}
+
+.TENTANG .p {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 961px;
+  height: 180px;
+  font-family: "Roboto-Medium", Helvetica;
+  font-weight: 500;
+  color: #002b6a;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: 33.6px;
+}
+
+.TENTANG .frame-2 {
+  display: inline-flex;
+  flex-direction: column;
+  height: 383px;
+  align-items: flex-start;
+  gap: 20px;
+  position: relative;
+  margin-bottom: -55.00px;
+}
+
+.TENTANG .frame-3 {
+  display: flex;
+  width: 1240px;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 180px;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.TENTANG .frame-4 {
+  display: flex;
+  flex-direction: column;
+  width: 297px;
+  height: 290px;
+  align-items: center;
+  gap: 14px;
+  position: relative;
+}
+
+.TENTANG .desain-tanpa-judul {
+  position: relative;
+  width: 204px;
+  height: 204px;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.TENTANG .text-wrapper-2 {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 222px;
+  height: 39px;
+  font-family: "Roboto-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #002b6a;
+  font-size: 20px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 28.0px;
+}
+
+.TENTANG .text-wrapper-3 {
+  position: relative;
+  width: 267px;
+  height: 19px;
+  font-family: "Roboto-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #002b6a;
+  font-size: 16px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 18.8px;
+  white-space: nowrap;
+}
+
+.TENTANG .text-wrapper-4 {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 267px;
+  height: 39px;
+  font-family: "Roboto-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #002b6a;
+  font-size: 20px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 28.0px;
+}
+
+.TENTANG .footer {
+  display: flex;
+  width: 1440px;
+  height: 268px;
+  align-items: center;
+  gap: 120px;
+  padding: 0px 100px;
+  position: absolute;
+  top: 889px;
+  left: 1px;
+  background-color: #ffffff;
+}
+
+.TENTANG .frame-5 {
+  display: flex;
+  flex-direction: column;
+  width: 315px;
+  height: 203px;
+  align-items: flex-start;
+  gap: 20px;
+  position: relative;
+}
+
+.TENTANG .logo {
+  display: flex;
+  height: 70px;
+  align-self: stretch;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  position: relative;
+}
+
+.TENTANG .seal-of-malang-city {
+  position: relative;
+  width: 46px;
+  height: 48px;
+  aspect-ratio: 0.96;
+  object-fit: cover;
+}
+
+.TENTANG .LOGO-HUT-KOTA {
+  position: relative;
+  width: 50px;
+  height: 66px;
+  aspect-ratio: 0.76;
+  object-fit: cover;
+}
+
+.TENTANG .lambang-UM {
+  position: relative;
+  width: 53px;
+  height: 47px;
+  aspect-ratio: 1.13;
+}
+
+.TENTANG .logo-tersier {
+  position: relative;
+  width: 50px;
+  height: 50px;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.TENTANG .img {
+  position: relative;
+  width: 46px;
+  height: 46px;
+  aspect-ratio: 1;
+}
+
+.TENTANG .frame-6 {
+  display: flex;
+  flex-direction: column;
+  width: 315px;
+  height: 108px;
+  align-items: center;
+  gap: 15px;
+  position: relative;
+}
+
+.TENTANG .text-wrapper-5 {
+  position: relative;
+  align-self: stretch;
+  height: 19px;
+  margin-top: -1.00px;
+  font-family: "Roboto-Bold", Helvetica;
+  font-weight: 700;
+  color: #002b6a;
+  font-size: 16px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 18.8px;
+  white-space: nowrap;
+}
+
+.TENTANG .text-wrapper-6 {
+  position: relative;
+  width: 287px;
+  height: 26px;
+  font-family: "Roboto-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #002b6a;
+  font-size: 16px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 18.8px;
+}
+
+.TENTANG .frame-7 {
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  height: 33px;
+}
+
+.TENTANG .frame-8 {
+  position: relative;
+  width: 398px;
+  height: 128px;
+}
+
+.TENTANG .text-wrapper-7 {
+  position: absolute;
+  top: 1px;
+  left: 0;
+  width: 351px;
+  font-family: "Roboto-ExtraBold", Helvetica;
+  font-weight: 800;
+  color: #002b6a;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 18.8px;
+  white-space: nowrap;
+}
+
+.TENTANG .jl-besar-ijen-no {
+  position: absolute;
+  top: 36px;
+  left: 27px;
+  width: 371px;
+  font-family: "Roboto-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #002b6a;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 18.8px;
+}
+
+.TENTANG .frame-9 {
+  position: relative;
+  width: 285px;
+  height: 136px;
+}
+
+.TENTANG .text-wrapper-8 {
+  position: absolute;
+  top: 1px;
+  left: 0;
+  width: 224px;
+  font-family: "Roboto-ExtraBold", Helvetica;
+  font-weight: 800;
+  color: #002b6a;
+  font-size: 16px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 18.8px;
+  white-space: nowrap;
+}
+
+.TENTANG .senin-sd-kamis {
+  position: absolute;
+  top: 36px;
+  left: 27px;
+  width: 310px;
+  font-family: "Roboto-Black", Helvetica;
+  font-weight: 900;
+  color: #002b6a;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 18.8px;
+}
+
+.TENTANG .copyright {
+  display: flex;
+  width: 1440px;
+  height: 71px;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  top: 1158px;
+  left: 0;
+}
+
+.TENTANG .div-wrapper {
+  display: flex;
+  width: 1440px;
+  height: 74px;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 10px 20px;
+  position: relative;
+  margin-top: -1.50px;
+  margin-bottom: -1.50px;
+  background-color: #002b6a;
+}
+
+.TENTANG .text-wrapper-9 {
+  position: relative;
+  width: 707px;
+  font-family: "Roboto-ExtraBold", Helvetica;
+  font-weight: 800;
+  color: #ffffff;
+  font-size: 20px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.TENTANG .header {
+  display: flex;
+  width: 1440px;
+  height: 99px;
+  align-items: center;
+  gap: 487px;
+  padding: 25px 100px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background-color: #ffffff;
+  box-shadow: 0px 4px 4px #00000040;
+}
+
+.TENTANG .logo-2 {
+  display: inline-flex;
+  height: 74px;
+  flex: 0 0 auto;
+  margin-top: -12.50px;
+  margin-bottom: -12.50px;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  position: relative;
+}
+
+.TENTANG .frame-10 {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 35px;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.TENTANG .text-wrapper-10 {
+  position: relative;
+  width: fit-content;
+  font-family: "Roboto-Bold", Helvetica;
+  font-weight: 700;
+  color: #002b6a;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.TENTANG .frame-11 {
+  display: flex;
+  width: 109.54px;
+  height: 36.51px;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 11px 40px;
+  position: relative;
+  background-color: #002b6a;
+  border-radius: 20px;
+  transform: rotate(-0.11deg);
+}
+
+.TENTANG .text-wrapper-11 {
+  width: 80.03px;
+  margin-top: -4.25px;
+  margin-bottom: -2.25px;
+  margin-left: -25.25px;
+  margin-right: -25.25px;
+  font-family: "Roboto-Black", Helvetica;
+  font-weight: 900;
+  color: #ffffff;
+  font-size: 18px;
+  text-align: center;
+  position: relative;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.TENTANG .accessibility {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 10px;
+  position: fixed;
+  top: 672px;
+  left: 1338px;
+  overflow: hidden;
+}
+
+.TENTANG .group {
+  position: relative;
+  width: 62px;
+  height: 62px;
+  background-color: #0048ff;
+  border-radius: 31px;
+}
+
+.TENTANG .ellipse {
+  position: absolute;
+  top: 5px;
+  left: 5px;
+  width: 51px;
+  height: 51px;
+  border-radius: 25.53px;
+  border: 3px solid;
+  border-color: #ffffff;
+}
+
+.TENTANG .accessibility-2 {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  width: 37px;
+  height: 37px;
+  aspect-ratio: 1;
+}
+/* =============================================
+   Original style.css content injected below
+   ============================================= */
+
+.TENTANG {
+  background-color: #ffffff;
+  overflow: hidden;
+  width: 100%;
+  min-width: 1440px;
+  min-height: 1231px;
+  position: relative;
+}
+
+.TENTANG .rectangle {
+  position: absolute;
+  top: -4px;
+  left: 3px;
+  width: 1440px;
+  height: 1235px;
+  background-color: #ffffff;
+}
+
+.TENTANG .kategori {
+  display: flex;
+  flex-direction: column;
+  width: 1440px;
+  height: 790px;
+  align-items: flex-start;
+  gap: 60px;
+  padding: 55px 100px;
+  position: absolute;
+  top: 99px;
+  left: 0;
+  background-color: #f7fafd;
+}
+
+.TENTANG .frame {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 35px;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.TENTANG .text-wrapper {
+  width: fit-content;
+  margin-top: -1.00px;
+  font-family: "Roboto-Bold", Helvetica;
+  font-weight: 700;
+  color: #002b6a;
+  font-size: 24px;
+  white-space: nowrap;
+  position: relative;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.TENTANG .div {
+  display: flex;
+  width: 1240px;
+  height: 229px;
+  align-items: center;
+  gap: 60px;
+  position: relative;
+}
+
+.TENTANG .contemporary-library {
+  position: relative;
+  width: 219px;
+  height: 219px;
+  aspect-ratio: 1;
+}
+
+.TENTANG .p {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 961px;
+  height: 180px;
+  font-family: "Roboto-Medium", Helvetica;
+  font-weight: 500;
+  color: #002b6a;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: 33.6px;
+}
+
+.TENTANG .frame-2 {
+  display: inline-flex;
+  flex-direction: column;
+  height: 383px;
+  align-items: flex-start;
+  gap: 20px;
+  position: relative;
+  margin-bottom: -55.00px;
+}
+
+.TENTANG .frame-3 {
+  display: flex;
+  width: 1240px;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 180px;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.TENTANG .frame-4 {
+  display: flex;
+  flex-direction: column;
+  width: 297px;
+  height: 290px;
+  align-items: center;
+  gap: 14px;
+  position: relative;
+}
+
+.TENTANG .desain-tanpa-judul {
+  position: relative;
+  width: 204px;
+  height: 204px;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.TENTANG .text-wrapper-2 {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 222px;
+  height: 39px;
+  font-family: "Roboto-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #002b6a;
+  font-size: 20px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 28.0px;
+}
+
+.TENTANG .text-wrapper-3 {
+  position: relative;
+  width: 267px;
+  height: 19px;
+  font-family: "Roboto-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #002b6a;
+  font-size: 16px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 18.8px;
+  white-space: nowrap;
+}
+
+.TENTANG .text-wrapper-4 {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 267px;
+  height: 39px;
+  font-family: "Roboto-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #002b6a;
+  font-size: 20px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 28.0px;
+}
+
+.TENTANG .footer {
+  display: flex;
+  width: 1440px;
+  height: 268px;
+  align-items: center;
+  gap: 120px;
+  padding: 0px 100px;
+  position: absolute;
+  top: 889px;
+  left: 1px;
+  background-color: #ffffff;
+}
+
+.TENTANG .frame-5 {
+  display: flex;
+  flex-direction: column;
+  width: 315px;
+  height: 203px;
+  align-items: flex-start;
+  gap: 20px;
+  position: relative;
+}
+
+.TENTANG .logo {
+  display: flex;
+  height: 70px;
+  align-self: stretch;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  position: relative;
+}
+
+.TENTANG .seal-of-malang-city {
+  position: relative;
+  width: 46px;
+  height: 48px;
+  aspect-ratio: 0.96;
+  object-fit: cover;
+}
+
+.TENTANG .LOGO-HUT-KOTA {
+  position: relative;
+  width: 50px;
+  height: 66px;
+  aspect-ratio: 0.76;
+  object-fit: cover;
+}
+
+.TENTANG .lambang-UM {
+  position: relative;
+  width: 53px;
+  height: 47px;
+  aspect-ratio: 1.13;
+}
+
+.TENTANG .logo-tersier {
+  position: relative;
+  width: 50px;
+  height: 50px;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.TENTANG .img {
+  position: relative;
+  width: 46px;
+  height: 46px;
+  aspect-ratio: 1;
+}
+
+.TENTANG .frame-6 {
+  display: flex;
+  flex-direction: column;
+  width: 315px;
+  height: 108px;
+  align-items: center;
+  gap: 15px;
+  position: relative;
+}
+
+.TENTANG .text-wrapper-5 {
+  position: relative;
+  align-self: stretch;
+  height: 19px;
+  margin-top: -1.00px;
+  font-family: "Roboto-Bold", Helvetica;
+  font-weight: 700;
+  color: #002b6a;
+  font-size: 16px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 18.8px;
+  white-space: nowrap;
+}
+
+.TENTANG .text-wrapper-6 {
+  position: relative;
+  width: 287px;
+  height: 26px;
+  font-family: "Roboto-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #002b6a;
+  font-size: 16px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 18.8px;
+}
+
+/* Reset address default italic style */
+.TENTANG .frame-6 address {
+  font-style: normal;
+}
+
+.TENTANG .text-wrapper-6 a {
+  color: #002b6a;
+  text-decoration: none;
+}
+
+.TENTANG .text-wrapper-6 a:hover {
+  text-decoration: underline;
+}
+
+.TENTANG .frame-7 {
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  height: 33px;
+}
+
+.TENTANG .frame-8 {
+  position: relative;
+  width: 398px;
+  height: 128px;
+  font-style: normal;
+}
+
+.TENTANG .text-wrapper-7 {
+  position: absolute;
+  top: 1px;
+  left: 0;
+  width: 351px;
+  font-family: "Roboto-ExtraBold", Helvetica;
+  font-weight: 800;
+  color: #002b6a;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 18.8px;
+  white-space: nowrap;
+}
+
+.TENTANG .jl-besar-ijen-no {
+  position: absolute;
+  top: 36px;
+  left: 27px;
+  width: 371px;
+  font-family: "Roboto-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #002b6a;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 18.8px;
+}
+
+.TENTANG .frame-9 {
+  position: relative;
+  width: 285px;
+  height: 136px;
+}
+
+.TENTANG .text-wrapper-8 {
+  position: absolute;
+  top: 1px;
+  left: 0;
+  width: 224px;
+  font-family: "Roboto-ExtraBold", Helvetica;
+  font-weight: 800;
+  color: #002b6a;
+  font-size: 16px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 18.8px;
+  white-space: nowrap;
+}
+
+.TENTANG .senin-sd-kamis {
+  position: absolute;
+  top: 36px;
+  left: 27px;
+  width: 310px;
+  font-family: "Roboto-Black", Helvetica;
+  font-weight: 900;
+  color: #002b6a;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 18.8px;
+}
+
+.TENTANG .copyright {
+  display: flex;
+  width: 1440px;
+  height: 71px;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  top: 1158px;
+  left: 0;
+}
+
+.TENTANG .div-wrapper {
+  display: flex;
+  width: 1440px;
+  height: 74px;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 10px 20px;
+  position: relative;
+  margin-top: -1.50px;
+  margin-bottom: -1.50px;
+  background-color: #002b6a;
+}
+
+.TENTANG .text-wrapper-9 {
+  position: relative;
+  width: 707px;
+  font-family: "Roboto-ExtraBold", Helvetica;
+  font-weight: 800;
+  color: #ffffff;
+  font-size: 20px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.TENTANG .header {
+  display: flex;
+  width: 1440px;
+  height: 99px;
+  align-items: center;
+  gap: 487px;
+  padding: 25px 100px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background-color: #ffffff;
+  box-shadow: 0px 4px 4px #00000040;
+  z-index: 100;
+}
+
+.TENTANG .logo-2 {
+  display: inline-flex;
+  height: 74px;
+  flex: 0 0 auto;
+  margin-top: -12.50px;
+  margin-bottom: -12.50px;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  position: relative;
+}
+
+.TENTANG .frame-10 {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 35px;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.TENTANG .text-wrapper-10 {
+  position: relative;
+  width: fit-content;
+  font-family: "Roboto-Bold", Helvetica;
+  font-weight: 700;
+  color: #002b6a;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+.TENTANG .text-wrapper-10:hover {
+  text-decoration: underline;
+}
+
+.TENTANG .frame-11 {
+  display: flex;
+  width: 109.54px;
+  height: 36.51px;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 11px 40px;
+  position: relative;
+  background-color: #002b6a;
+  border-radius: 20px;
+  transform: rotate(-0.11deg);
+}
+
+.TENTANG .text-wrapper-11 {
+  width: 80.03px;
+  margin-top: -4.25px;
+  margin-bottom: -2.25px;
+  margin-left: -25.25px;
+  margin-right: -25.25px;
+  font-family: "Roboto-Black", Helvetica;
+  font-weight: 900;
+  color: #ffffff;
+  font-size: 18px;
+  text-align: center;
+  position: relative;
+  letter-spacing: 0;
+  line-height: normal;
+  text-decoration: none;
+}
+
+.TENTANG .accessibility {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 10px;
+  position: fixed;
+  top: 672px;
+  left: 1338px;
+  overflow: hidden;
+  z-index: 100;
+}
+
+.TENTANG .group {
+  position: relative;
+  width: 62px;
+  height: 62px;
+  background-color: #0048ff;
+  border-radius: 31px;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  display: block;
+}
+
+.TENTANG .group:focus-visible {
+  outline: 2px solid #ffffff;
+  outline-offset: 2px;
+}
+
+.TENTANG .ellipse {
+  position: absolute;
+  top: 5px;
+  left: 5px;
+  width: 51px;
+  height: 51px;
+  border-radius: 25.53px;
+  border: 3px solid;
+  border-color: #ffffff;
+}
+
+.TENTANG .accessibility-2 {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  width: 37px;
+  height: 37px;
+  aspect-ratio: 1;
+}
